@@ -127,4 +127,6 @@
     <string name="err_credentials_undecryptable">Die Zugangsdaten können nicht entschlüsselt werden (Displaysperre entfernt oder geändert oder Daten beschädigt): Sie müssen neu eingegeben werden</string>
     <string name="err_save_failed">Daten konnten nicht gespeichert werden</string>
     <string name="err_credentials_unreadable">Zugangsdaten nicht lesbar</string>
+    <string name="state_locked">Gesperrt</string>
+    <string name="state_unlocked">Entsperrt</string>
 </resources>

@@ -130,4 +130,6 @@
     <string name="err_credentials_undecryptable">No se pueden descifrar las credenciales (se ha quitado o cambiado el bloqueo de pantalla, o los datos están dañados): tienes que volver a introducirlas</string>
     <string name="err_save_failed">No se han podido guardar los datos</string>
     <string name="err_credentials_unreadable">No se pueden leer las credenciales</string>
+    <string name="state_locked">Bloqueado</string>
+    <string name="state_unlocked">Desbloqueado</string>
 </resources>

@@ -124,4 +124,6 @@
     <string name="err_credentials_undecryptable">无法解密登录凭据（屏幕锁定已移除或更改，或数据已损坏）：需要重新输入</string>
     <string name="err_save_failed">无法保存数据</string>
     <string name="err_credentials_unreadable">无法读取登录凭据</string>
+    <string name="state_locked">已锁定</string>
+    <string name="state_unlocked">已解锁</string>
 </resources>

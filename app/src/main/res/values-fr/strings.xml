@@ -130,4 +130,6 @@
     <string name="err_credentials_undecryptable">Impossible de déchiffrer les identifiants (verrouillage de l’écran supprimé ou modifié, ou données endommagées) : vous devez les saisir à nouveau</string>
     <string name="err_save_failed">Impossible d’enregistrer les données</string>
     <string name="err_credentials_unreadable">Identifiants illisibles</string>
+    <string name="state_locked">Verrouillé</string>
+    <string name="state_unlocked">Déverrouillé</string>
 </resources>

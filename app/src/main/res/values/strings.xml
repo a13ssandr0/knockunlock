@@ -160,4 +160,6 @@
     <string name="tile_label_23" translatable="false">Dahua 23</string>
     <string name="tile_label_24" translatable="false">Dahua 24</string>
     <string name="tile_label_25" translatable="false">Dahua 25</string>
+    <string name="state_locked">Locked</string>
+    <string name="state_unlocked">Unlocked</string>
 </resources>

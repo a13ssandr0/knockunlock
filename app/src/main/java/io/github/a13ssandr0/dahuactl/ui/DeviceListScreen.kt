@@ -37,8 +37,15 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.TextButton
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.rememberVectorPainter
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -104,32 +111,38 @@ fun DeviceListScreen(
             TopAppBar(
                 title = { Text(stringResource(R.string.app_name)) },
                 actions = {
-                    // Padlock: full colour = session unlocked (tap to lock now), grey = locked.
-                    IconButton(onClick = {
-                        if (unlocked) {
-                            SessionLock.lock()
-                            scope.launch { snack.showSnackbar(ctx.getString(R.string.snack_locked)) }
-                        } else {
-                            BiometricGate.unlockThen(
-                                activity, activity.getString(R.string.auth_subtitle_unlock), store,
-                                onOk = {
-                                    val minutes = (SessionLock.TIMEOUT_MS / 60_000L).toInt()
-                                    scope.launch {
-                                        snack.showSnackbar(
-                                            ctx.resources.getQuantityString(R.plurals.snack_unlocked, minutes, minutes)
-                                        )
-                                    }
-                                },
-                                onFail = { scope.launch { snack.showSnackbar(it) } }
-                            )
-                        }
+                    // Padlock: closed and blue = session unlocked (tap to lock now), open and grey = locked.
+                    TextButton(
+                        // Fixed blue: the theme primary follows the wallpaper.
+                        colors = ButtonDefaults.textButtonColors(
+                            contentColor = if (unlocked) Color(0xFF1E88E5) else MaterialTheme.colorScheme.onSurfaceVariant
+                        ),
+                        onClick = {
+                            if (unlocked) {
+                                SessionLock.lock()
+                                scope.launch { snack.showSnackbar(ctx.getString(R.string.snack_locked)) }
+                            } else {
+                                BiometricGate.unlockThen(
+                                    activity, activity.getString(R.string.auth_subtitle_unlock), store,
+                                    onOk = {
+                                        val minutes = (SessionLock.TIMEOUT_MS / 60_000L).toInt()
+                                        scope.launch {
+                                            snack.showSnackbar(
+                                                ctx.resources.getQuantityString(R.plurals.snack_unlocked, minutes, minutes)
+                                            )
+                                        }
+                                    },
+                                    onFail = { scope.launch { snack.showSnackbar(it) } }
+                                )
+                            }
                     }) {
                         Icon(
-                            Icons.Default.Lock,
+                            if (unlocked) rememberVectorPainter(Icons.Default.Lock)
+                            else painterResource(R.drawable.ic_lock_open),
                             contentDescription = stringResource(if (unlocked) R.string.cd_lock_now else R.string.cd_unlock),
-                            tint = if (unlocked) MaterialTheme.colorScheme.primary
-                            else MaterialTheme.colorScheme.onSurfaceVariant,
                         )
+                        Spacer(Modifier.width(ButtonDefaults.IconSpacing))
+                        Text(stringResource(if (unlocked) R.string.state_unlocked else R.string.state_locked))
                     }
                     IconButton(onClick = onTiles) {
                         Icon(Icons.Default.Settings, contentDescription = stringResource(R.string.cd_configure_tiles))
