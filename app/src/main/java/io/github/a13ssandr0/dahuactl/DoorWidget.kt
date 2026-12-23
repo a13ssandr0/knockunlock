@@ -54,6 +54,7 @@ import io.github.a13ssandr0.dahuactl.data.defaultDoorName
 import io.github.a13ssandr0.dahuactl.data.displayName
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 
 /**
@@ -224,6 +225,8 @@ class DoorWidget : GlanceAppWidget() {
 
         const val UNLOCK_FRAMES = 56 // number of ImageViews in widget_unlock_anim.xml
 
+        const val ACTION_REFRESH = "io.github.a13ssandr0.dahuactl.REFRESH_WIDGETS"
+
         const val PHASE_IDLE = "idle"
         const val PHASE_CONNECTING = "connecting"
         const val PHASE_AUTH = "auth"
@@ -241,9 +244,9 @@ class DoorWidget : GlanceAppWidget() {
          * Redraws every widget after something outside its state changed (devices, labels, language): Glance
          * redraws only when the state changes. Own scope, so it survives the screen that asked for it.
          */
-        fun refresh(context: Context) {
+        fun refresh(context: Context): Job {
             val app = context.applicationContext
-            CoroutineScope(Dispatchers.Default).launch {
+            return CoroutineScope(Dispatchers.Default).launch {
                 for (id in GlanceAppWidgetManager(app).getGlanceIds(DoorWidget::class.java)) {
                     updateAppWidgetState(app, id) { it[REVISION_KEY] = System.currentTimeMillis() }
                     DoorWidget().update(app, id)
@@ -258,6 +261,12 @@ class DoorWidgetReceiver : GlanceAppWidgetReceiver() {
 
     override fun onReceive(context: Context, intent: Intent) {
         super.onReceive(context, intent)
-        if (intent.action == Intent.ACTION_LOCALE_CHANGED) DoorWidget.refresh(context)
+        when (intent.action) {
+            Intent.ACTION_LOCALE_CHANGED -> DoorWidget.refresh(context)
+            // Our own alarm: keep the process alive until the redraw is done.
+            DoorWidget.ACTION_REFRESH -> goAsync().let { pending ->
+                DoorWidget.refresh(context).invokeOnCompletion { pending.finish() }
+            }
+        }
     }
 }

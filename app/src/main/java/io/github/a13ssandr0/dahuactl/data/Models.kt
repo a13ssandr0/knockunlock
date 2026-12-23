@@ -30,7 +30,7 @@ data class Door(
 }
 
 /** Default door name in the current language. */
-fun defaultDoorName(context: Context, index: Int): String = context.getString(R.string.door_default_name, index)
+fun defaultDoorName(context: Context, index: Int): String = context.getString(R.string.door_default_name, index + 1) // shown from 1, the protocol counts from 0
 
 /** The user's label, otherwise the default name in the current language. */
 fun Door.displayName(context: Context): String =

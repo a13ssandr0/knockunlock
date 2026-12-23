@@ -5,10 +5,10 @@ import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.fragment.app.FragmentActivity
-import androidx.lifecycle.lifecycleScope
 import io.github.a13ssandr0.dahuactl.data.DeviceStore
 import io.github.a13ssandr0.dahuactl.data.DoorRef
 import io.github.a13ssandr0.dahuactl.net.DahuaClient
+import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.launch
 
 /**
@@ -25,6 +25,12 @@ class OpenDoorActivity : FragmentActivity() {
             finish()
             return
         }
+        // A previous instance, destroyed by Home, may still be opening: never send a second command meanwhile.
+        if (opening) {
+            Toast.makeText(this, getString(R.string.err_open_in_progress), Toast.LENGTH_SHORT).show()
+            finish()
+            return
+        }
         val refs = intent.getStringArrayExtra(EXTRA_REFS)?.mapNotNull { DoorRef.decode(it) }.orEmpty()
         if (refs.isEmpty()) {
             Toast.makeText(this, getString(R.string.err_no_doors_configured), Toast.LENGTH_SHORT).show()
@@ -34,14 +40,18 @@ class OpenDoorActivity : FragmentActivity() {
         BiometricGate.unlockThen(
             this, getString(R.string.auth_subtitle_open), DeviceStore.get(this),
             onOk = {
-                lifecycleScope.launch {
-                    val r = DahuaClient.openDoors(refs, WidgetStatus.callback(this@OpenDoorActivity))
-                    Toast.makeText(
-                        this@OpenDoorActivity,
-                        r.getOrElse { it.message ?: getString(R.string.error_generic) },
-                        Toast.LENGTH_LONG
-                    ).show()
-                    finish()
+                // Not tied to the activity: going Home destroys it, and the result must still be shown.
+                val app = applicationContext
+                opening = true
+                scope.launch {
+                    try {
+                        val r = DahuaClient.openDoors(refs, WidgetStatus.callback(app))
+                        Toast.makeText(app, r.getOrElse { it.message ?: app.getString(R.string.error_generic) }, Toast.LENGTH_LONG)
+                            .show()
+                    } finally {
+                        opening = false
+                        finish()
+                    }
                 }
             },
             onFail = { msg ->
@@ -59,6 +69,9 @@ class OpenDoorActivity : FragmentActivity() {
 
     companion object {
         private const val EXTRA_REFS = "refs"
+
+        private val scope = MainScope()
+        private var opening = false // main thread only
 
         fun intent(context: Context, refs: List<DoorRef>): Intent =
             Intent(context, OpenDoorActivity::class.java)

@@ -1,6 +1,9 @@
 package io.github.a13ssandr0.dahuactl
 
+import android.app.AlarmManager
+import android.app.PendingIntent
 import android.content.Context
+import android.content.Intent
 import androidx.glance.GlanceId
 import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.glance.appwidget.state.getAppWidgetState
@@ -80,6 +83,7 @@ object WidgetStatus {
             key != DoorWidget.PHASE_IDLE -> System.currentTimeMillis() + BUSY_MS
             else -> 0L
         }
+        if (!hold && until > 0) redrawAt(e.ctx, until + 1_000)
         for (id in GlanceAppWidgetManager(e.ctx).getGlanceIds(DoorWidget::class.java)) {
             val prefs = getAppWidgetState(e.ctx, PreferencesGlanceStateDefinition, id)
             if (e.ref != null && prefs[DoorWidget.REF_KEY] != e.ref.encode()) continue
@@ -94,6 +98,15 @@ object WidgetStatus {
                 runCatching { revert(e.ctx, id, until) }
             }
         }
+    }
+
+    /** Redraws at the deadline through the system, so it happens even if this process has been killed. */
+    private fun redrawAt(ctx: Context, at: Long) {
+        val intent = Intent(ctx, DoorWidgetReceiver::class.java).setAction(DoorWidget.ACTION_REFRESH)
+        ctx.getSystemService(AlarmManager::class.java).set(
+            AlarmManager.RTC, at,
+            PendingIntent.getBroadcast(ctx, 0, intent, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT),
+        )
     }
 
     /** Goes back to normal, but only if no newer operation has changed the widget. */

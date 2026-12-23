@@ -93,7 +93,7 @@ object DahuaClient {
                     val oid = inst.optLong("result", -1)
                     if (oid < 0) {
                         throw DahuaException(
-                            Phase.Kind.OTHER, AppStrings.get(R.string.err_cannot_instantiate_door, ref.doorIndex)
+                            Phase.Kind.OTHER, AppStrings.get(R.string.err_cannot_instantiate_door, ref.doorIndex + 1)
                         )
                     }
                     val res = s.call(
@@ -113,7 +113,7 @@ object DahuaClient {
                         done += ref
                         onPhase(ref, Phase.Unlocked)
                     } else {
-                        errors += AppStrings.get(R.string.err_door_rejected, device.name, ref.doorIndex)
+                        errors += AppStrings.get(R.string.err_door_rejected, device.name, ref.doorIndex + 1)
                         onPhase(ref, Phase.Failed(Phase.Kind.OTHER, AppStrings.get(R.string.err_door_rejected_short)))
                     }
                 }
