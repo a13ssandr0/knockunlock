@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/settings_general" app:iconSpaceReserved="false">
+        <Preference app:key="tiles" app:title="@string/cd_configure_tiles" app:iconSpaceReserved="false" />
+        <Preference app:key="export" app:title="@string/menu_export" app:iconSpaceReserved="false" />
+        <Preference app:key="import" app:title="@string/menu_import" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/settings_about" app:iconSpaceReserved="false">
+        <Preference app:title="@string/about_source" app:summary="github.com/a13ssandr0/knockunlock"
+            app:iconSpaceReserved="false">
+            <intent android:action="android.intent.action.VIEW"
+                android:data="https://github.com/a13ssandr0/knockunlock" />
+        </Preference>
+        <Preference app:title="@string/menu_privacy" app:iconSpaceReserved="false">
+            <intent android:action="android.intent.action.VIEW"
+                android:data="https://github.com/a13ssandr0/knockunlock/blob/main/PRIVACY.md" />
+        </Preference>
+        <Preference app:title="@string/about_author" app:summary="Alessandro Campolo"
+            app:selectable="false" app:iconSpaceReserved="false" />
+        <Preference app:key="version" app:title="@string/about_version" app:selectable="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

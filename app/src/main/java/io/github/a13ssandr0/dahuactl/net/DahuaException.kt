@@ -1,9 +1,0 @@
-package io.github.a13ssandr0.dahuactl.net
-
-import java.io.IOException
-
-/**
- * Controller error with a [kind] that code can read: the UI decides what to do from the type (e.g. suggest
- * checking the credentials), never by comparing text, which depends on the language.
- */
-class DahuaException(val kind: Phase.Kind, message: String) : IOException(message)

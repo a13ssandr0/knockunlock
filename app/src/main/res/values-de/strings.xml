@@ -68,19 +68,19 @@
 
     <!-- Tile configuration -->
     <string name="tiles_title">Kacheln der Schnelleinstellungen</string>
-    <string name="tiles_info">Fügen Sie die Kacheln „Dahua N“ über die Schnelleinstellungen von Android hinzu (Stiftsymbol) und weisen Sie hier jeder eine oder mehrere Türen zu.</string>
+    <string name="tiles_info">Fügen Sie die Kacheln „Kachel N“ über die Schnelleinstellungen von Android hinzu (Stiftsymbol) und weisen Sie hier jeder eine oder mehrere Türen zu.</string>
     <string name="tile_not_configured">Nicht eingerichtet</string>
     <string name="tile_summary">%1$s (%2$s)</string>
     <string name="tile_summary_removed">%1$s (entfernt)</string>
     <string name="tile_no_doors_title">Keine Türen verfügbar</string>
     <string name="tile_no_doors_body">Um eine Kachel einzurichten, müssen Sie zuerst einen Controller mit mindestens einer sichtbaren Tür hinzufügen. Gehen Sie zurück zur Liste und tippen Sie auf „Gerät hinzufügen“.</string>
-    <string name="tile_dialog_title">Dahua %1$d: Welche Türen soll diese Kachel öffnen?</string>
+    <string name="tile_dialog_title">Kachel %1$d: Welche Türen soll diese Kachel öffnen?</string>
 
     <!-- Widget (short texts: they must fit a single column) -->
     <string name="widget_description">Öffnet eine Tür mit einem Tippen</string>
     <string name="widget_config_title">Tür für das Widget wählen</string>
     <string name="widget_no_doors">Keine Türen verfügbar: Fügen Sie zuerst in der App ein Gerät hinzu.</string>
-    <string name="widget_open_app">Dahua Control öffnen</string>
+    <string name="widget_open_app">Knock Unlock öffnen</string>
     <string name="widget_setup">Einrichten</string>
     <string name="widget_tap_to_choose">Zum Wählen tippen</string>
     <string name="widget_choose_door">Tür wählen</string>
@@ -129,4 +129,48 @@
     <string name="err_credentials_unreadable">Zugangsdaten nicht lesbar</string>
     <string name="state_locked">Gesperrt</string>
     <string name="state_unlocked">Entsperrt</string>
+    <string name="menu_export">Geräte exportieren</string>
+    <string name="menu_import">Geräte importieren</string>
+    <string name="auth_subtitle_export">Zum Exportieren der Zugangsdaten</string>
+    <string name="auth_subtitle_import">Zum Speichern der importierten Zugangsdaten</string>
+    <string name="backup_hint">Die Datei enthält Ihre Zugangsdaten: Wer sie besitzt und die Passphrase kennt, kann die Türen öffnen. Verwenden Sie mindestens %d Zeichen. Eine vergessene Passphrase lässt sich nicht wiederherstellen.</string>
+    <string name="backup_passphrase">Passphrase</string>
+    <string name="backup_passphrase_repeat">Passphrase wiederholen</string>
+    <string name="backup_exported">Exportierte Geräte: %d</string>
+    <string name="backup_imported">Importierte Geräte: %d</string>
+    <string name="backup_wrong_passphrase">Falsche Passphrase oder keine gültige Sicherungsdatei</string>
+    <string name="backup_failed">Der Vorgang ist fehlgeschlagen</string>
+    <string name="menu_privacy">Datenschutzerklärung</string>
+    <string name="tile_name">Kachel %1$d</string>
+    <string name="tile_label_1">Kachel 1</string>
+    <string name="tile_label_2">Kachel 2</string>
+    <string name="tile_label_3">Kachel 3</string>
+    <string name="tile_label_4">Kachel 4</string>
+    <string name="tile_label_5">Kachel 5</string>
+    <string name="tile_label_6">Kachel 6</string>
+    <string name="tile_label_7">Kachel 7</string>
+    <string name="tile_label_8">Kachel 8</string>
+    <string name="tile_label_9">Kachel 9</string>
+    <string name="tile_label_10">Kachel 10</string>
+    <string name="tile_label_11">Kachel 11</string>
+    <string name="tile_label_12">Kachel 12</string>
+    <string name="tile_label_13">Kachel 13</string>
+    <string name="tile_label_14">Kachel 14</string>
+    <string name="tile_label_15">Kachel 15</string>
+    <string name="tile_label_16">Kachel 16</string>
+    <string name="tile_label_17">Kachel 17</string>
+    <string name="tile_label_18">Kachel 18</string>
+    <string name="tile_label_19">Kachel 19</string>
+    <string name="tile_label_20">Kachel 20</string>
+    <string name="tile_label_21">Kachel 21</string>
+    <string name="tile_label_22">Kachel 22</string>
+    <string name="tile_label_23">Kachel 23</string>
+    <string name="tile_label_24">Kachel 24</string>
+    <string name="tile_label_25">Kachel 25</string>
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_general">Allgemein</string>
+    <string name="settings_about">Über die App</string>
+    <string name="about_source">Quellcode auf GitHub</string>
+    <string name="about_author">Entwickler</string>
+    <string name="about_version">Version</string>
 </resources>

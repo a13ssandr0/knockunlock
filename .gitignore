@@ -5,3 +5,7 @@ build/
 .kotlin/
 *.apk
 .idea/
+keystore.properties
+*.jks
+*.keystore
+*.dctl

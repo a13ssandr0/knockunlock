@@ -70,19 +70,19 @@
 
     <!-- Tile configuration -->
     <string name="tiles_title">Blocs de réglages rapides</string>
-    <string name="tiles_info">Ajoutez les blocs « Dahua N » depuis les réglages rapides d’Android (icône en forme de crayon), puis associez ici une ou plusieurs portes à chacun.</string>
+    <string name="tiles_info">Ajoutez les blocs « Bloc N » depuis les réglages rapides d’Android (icône en forme de crayon), puis associez ici une ou plusieurs portes à chacun.</string>
     <string name="tile_not_configured">Non configuré</string>
     <string name="tile_summary">%1$s (%2$s)</string>
     <string name="tile_summary_removed">%1$s (supprimée)</string>
     <string name="tile_no_doors_title">Aucune porte disponible</string>
     <string name="tile_no_doors_body">Pour configurer un bloc, ajoutez d’abord un contrôleur avec au moins une porte visible. Revenez à la liste et appuyez sur « Ajouter un appareil ».</string>
-    <string name="tile_dialog_title">Dahua %1$d : quelles portes ouvre-t-il ?</string>
+    <string name="tile_dialog_title">Bloc %1$d : quelles portes ouvre-t-il ?</string>
 
     <!-- Widget (short texts: they must fit a single column) -->
     <string name="widget_description">Ouvre une porte d’une simple pression</string>
     <string name="widget_config_title">Choisissez la porte du widget</string>
     <string name="widget_no_doors">Aucune porte disponible : ajoutez d’abord un appareil dans l’application.</string>
-    <string name="widget_open_app">Ouvrir Dahua Control</string>
+    <string name="widget_open_app">Ouvrir Knock Unlock</string>
     <string name="widget_setup">Configurer</string>
     <string name="widget_tap_to_choose">Appuyez pour choisir</string>
     <string name="widget_choose_door">Choisir la porte</string>
@@ -132,4 +132,48 @@
     <string name="err_credentials_unreadable">Identifiants illisibles</string>
     <string name="state_locked">Verrouillé</string>
     <string name="state_unlocked">Déverrouillé</string>
+    <string name="menu_export">Exporter les appareils</string>
+    <string name="menu_import">Importer des appareils</string>
+    <string name="auth_subtitle_export">Pour exporter les identifiants</string>
+    <string name="auth_subtitle_import">Pour enregistrer les identifiants importés</string>
+    <string name="backup_hint">Le fichier contient vos identifiants : toute personne qui le possède et connaît la phrase secrète peut ouvrir les portes. Utilisez au moins %d caractères. Une phrase secrète oubliée ne peut pas être récupérée.</string>
+    <string name="backup_passphrase">Phrase secrète</string>
+    <string name="backup_passphrase_repeat">Répétez la phrase secrète</string>
+    <string name="backup_exported">Appareils exportés : %d</string>
+    <string name="backup_imported">Appareils importés : %d</string>
+    <string name="backup_wrong_passphrase">Phrase secrète incorrecte ou fichier de sauvegarde non valide</string>
+    <string name="backup_failed">L’opération a échoué</string>
+    <string name="menu_privacy">Politique de confidentialité</string>
+    <string name="tile_name">Bloc %1$d</string>
+    <string name="tile_label_1">Bloc 1</string>
+    <string name="tile_label_2">Bloc 2</string>
+    <string name="tile_label_3">Bloc 3</string>
+    <string name="tile_label_4">Bloc 4</string>
+    <string name="tile_label_5">Bloc 5</string>
+    <string name="tile_label_6">Bloc 6</string>
+    <string name="tile_label_7">Bloc 7</string>
+    <string name="tile_label_8">Bloc 8</string>
+    <string name="tile_label_9">Bloc 9</string>
+    <string name="tile_label_10">Bloc 10</string>
+    <string name="tile_label_11">Bloc 11</string>
+    <string name="tile_label_12">Bloc 12</string>
+    <string name="tile_label_13">Bloc 13</string>
+    <string name="tile_label_14">Bloc 14</string>
+    <string name="tile_label_15">Bloc 15</string>
+    <string name="tile_label_16">Bloc 16</string>
+    <string name="tile_label_17">Bloc 17</string>
+    <string name="tile_label_18">Bloc 18</string>
+    <string name="tile_label_19">Bloc 19</string>
+    <string name="tile_label_20">Bloc 20</string>
+    <string name="tile_label_21">Bloc 21</string>
+    <string name="tile_label_22">Bloc 22</string>
+    <string name="tile_label_23">Bloc 23</string>
+    <string name="tile_label_24">Bloc 24</string>
+    <string name="tile_label_25">Bloc 25</string>
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_general">Général</string>
+    <string name="settings_about">À propos</string>
+    <string name="about_source">Code source sur GitHub</string>
+    <string name="about_author">Développeur</string>
+    <string name="about_version">Version</string>
 </resources>

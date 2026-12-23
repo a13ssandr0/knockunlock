@@ -70,19 +70,19 @@
 
     <!-- Tile configuration -->
     <string name="tiles_title">Recuadros de ajustes rápidos</string>
-    <string name="tiles_info">Añade los recuadros «Dahua N» desde los ajustes rápidos de Android (icono del lápiz) y asigna aquí una o varias puertas a cada uno.</string>
+    <string name="tiles_info">Añade los recuadros «Recuadro N» desde los ajustes rápidos de Android (icono del lápiz) y asigna aquí una o varias puertas a cada uno.</string>
     <string name="tile_not_configured">Sin configurar</string>
     <string name="tile_summary">%1$s (%2$s)</string>
     <string name="tile_summary_removed">%1$s (eliminada)</string>
     <string name="tile_no_doors_title">No hay puertas disponibles</string>
     <string name="tile_no_doors_body">Para configurar un recuadro, primero tienes que añadir un controlador con al menos una puerta visible. Vuelve a la lista y toca «Añadir dispositivo».</string>
-    <string name="tile_dialog_title">Dahua %1$d: ¿qué puertas abre?</string>
+    <string name="tile_dialog_title">Recuadro %1$d: ¿qué puertas abre?</string>
 
     <!-- Widget (short texts: they must fit a single column) -->
     <string name="widget_description">Abre una puerta con un toque</string>
     <string name="widget_config_title">Elige la puerta del widget</string>
     <string name="widget_no_doors">No hay puertas disponibles: añade primero un dispositivo en la aplicación.</string>
-    <string name="widget_open_app">Abrir Dahua Control</string>
+    <string name="widget_open_app">Abrir Knock Unlock</string>
     <string name="widget_setup">Configurar</string>
     <string name="widget_tap_to_choose">Toca para elegir</string>
     <string name="widget_choose_door">Elegir puerta</string>
@@ -132,4 +132,48 @@
     <string name="err_credentials_unreadable">No se pueden leer las credenciales</string>
     <string name="state_locked">Bloqueado</string>
     <string name="state_unlocked">Desbloqueado</string>
+    <string name="menu_export">Exportar dispositivos</string>
+    <string name="menu_import">Importar dispositivos</string>
+    <string name="auth_subtitle_export">Para exportar las credenciales</string>
+    <string name="auth_subtitle_import">Para guardar las credenciales importadas</string>
+    <string name="backup_hint">El archivo contiene tus credenciales: quien lo tenga y conozca la frase de contraseña puede abrir las puertas. Usa al menos %d caracteres. Una frase de contraseña olvidada no se puede recuperar.</string>
+    <string name="backup_passphrase">Frase de contraseña</string>
+    <string name="backup_passphrase_repeat">Repite la frase de contraseña</string>
+    <string name="backup_exported">Dispositivos exportados: %d</string>
+    <string name="backup_imported">Dispositivos importados: %d</string>
+    <string name="backup_wrong_passphrase">Frase de contraseña incorrecta o archivo de copia no válido</string>
+    <string name="backup_failed">La operación ha fallado</string>
+    <string name="menu_privacy">Política de privacidad</string>
+    <string name="tile_name">Recuadro %1$d</string>
+    <string name="tile_label_1">Recuadro 1</string>
+    <string name="tile_label_2">Recuadro 2</string>
+    <string name="tile_label_3">Recuadro 3</string>
+    <string name="tile_label_4">Recuadro 4</string>
+    <string name="tile_label_5">Recuadro 5</string>
+    <string name="tile_label_6">Recuadro 6</string>
+    <string name="tile_label_7">Recuadro 7</string>
+    <string name="tile_label_8">Recuadro 8</string>
+    <string name="tile_label_9">Recuadro 9</string>
+    <string name="tile_label_10">Recuadro 10</string>
+    <string name="tile_label_11">Recuadro 11</string>
+    <string name="tile_label_12">Recuadro 12</string>
+    <string name="tile_label_13">Recuadro 13</string>
+    <string name="tile_label_14">Recuadro 14</string>
+    <string name="tile_label_15">Recuadro 15</string>
+    <string name="tile_label_16">Recuadro 16</string>
+    <string name="tile_label_17">Recuadro 17</string>
+    <string name="tile_label_18">Recuadro 18</string>
+    <string name="tile_label_19">Recuadro 19</string>
+    <string name="tile_label_20">Recuadro 20</string>
+    <string name="tile_label_21">Recuadro 21</string>
+    <string name="tile_label_22">Recuadro 22</string>
+    <string name="tile_label_23">Recuadro 23</string>
+    <string name="tile_label_24">Recuadro 24</string>
+    <string name="tile_label_25">Recuadro 25</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_general">General</string>
+    <string name="settings_about">Información</string>
+    <string name="about_source">Código fuente en GitHub</string>
+    <string name="about_author">Desarrollador</string>
+    <string name="about_version">Versión</string>
 </resources>

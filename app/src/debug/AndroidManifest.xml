@@ -6,7 +6,7 @@
             android:name=".debug.WidgetPreviewReceiver"
             android:exported="true">
             <intent-filter>
-                <action android:name="io.github.a13ssandr0.dahuactl.debug.WIDGET_PREVIEW" />
+                <action android:name="io.github.a13ssandr0.knockunlock.debug.WIDGET_PREVIEW" />
             </intent-filter>
         </receiver>
     </application>

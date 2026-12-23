@@ -1,4 +1,5 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import java.util.Properties
 
 plugins {
     id("com.android.application")
@@ -10,16 +11,42 @@ plugins {
 // and stay encrypted with an Android Keystore key.
 
 android {
-    namespace = "io.github.a13ssandr0.dahuactl"
+    namespace = "io.github.a13ssandr0.knockunlock"
     compileSdk = 36
     buildToolsVersion = "36.0.0"
 
     defaultConfig {
-        applicationId = "io.github.a13ssandr0.dahuactl"
+        applicationId = "io.github.a13ssandr0.knockunlock"
         minSdk = 29
         targetSdk = 36
         versionCode = 3
         versionName = "3.0"
+    }
+
+    // The upload key lives outside the repository. Without keystore.properties the release APK is left
+    // unsigned, which is what F-Droid expects.
+    val keystore = rootProject.file("keystore.properties")
+    if (keystore.exists()) {
+        val props = Properties().apply { keystore.inputStream().use(::load) }
+        signingConfigs.create("release") {
+            storeFile = file(props.getProperty("storeFile"))
+            storePassword = props.getProperty("storePassword")
+            keyAlias = props.getProperty("keyAlias")
+            keyPassword = props.getProperty("keyPassword")
+        }
+    }
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            signingConfig = signingConfigs.findByName("release")
+        }
+    }
+    // Encrypted list of dependencies that only Google can read: F-Droid refuses it.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
 
     buildFeatures { compose = true }
@@ -46,6 +73,10 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-process:2.9.4")
     implementation("androidx.glance:glance-appwidget:1.1.1")
     implementation("androidx.biometric:biometric:1.1.0")
+    implementation("androidx.appcompat:appcompat:1.7.1")
+    implementation("androidx.preference:preference-ktx:1.2.1")
+    // biometric pulls in an old fragment that crashes on activity results (file picker).
+    implementation("androidx.fragment:fragment:1.8.9")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20250517")

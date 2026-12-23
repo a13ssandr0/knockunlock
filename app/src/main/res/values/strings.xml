@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Default language: English. Every user-facing string goes here; translations live in values-*. -->
 <resources>
-    <string name="app_name" translatable="false">Dahua Control</string>
+    <string name="app_name" translatable="false">Knock Unlock</string>
 
     <!-- Generic actions -->
     <string name="action_ok">OK</string>
@@ -72,19 +72,19 @@
 
     <!-- Tile configuration -->
     <string name="tiles_title">Quick settings tiles</string>
-    <string name="tiles_info">Add the \"Dahua N\" tiles from Android’s quick settings (pencil icon) and assign one or more doors to each one here.</string>
+    <string name="tiles_info">Add the \"Tile N\" tiles from Android’s quick settings (pencil icon) and assign one or more doors to each one here.</string>
     <string name="tile_not_configured">Not set up</string>
     <string name="tile_summary">%1$s (%2$s)</string>
     <string name="tile_summary_removed">%1$s (removed)</string>
     <string name="tile_no_doors_title">No doors available</string>
     <string name="tile_no_doors_body">To set up a tile you first need to add a controller with at least one visible door. Go back to the list and tap \"Add device\".</string>
-    <string name="tile_dialog_title">Dahua %1$d: which doors does it open?</string>
+    <string name="tile_dialog_title">Tile %1$d: which doors does it open?</string>
 
     <!-- Widget (short texts: they must fit a single column) -->
     <string name="widget_description">Opens a door with one tap</string>
     <string name="widget_config_title">Choose the widget’s door</string>
     <string name="widget_no_doors">No doors available: add a device in the app first.</string>
-    <string name="widget_open_app">Open Dahua Control</string>
+    <string name="widget_open_app">Open Knock Unlock</string>
     <string name="widget_setup">Set up</string>
     <string name="widget_tap_to_choose">Tap to choose</string>
     <string name="widget_choose_door">Choose door</string>
@@ -134,32 +134,50 @@
     <string name="err_credentials_unreadable">Credentials unreadable</string>
 
     <!-- Brand names: tiles are numbered, and the manifest cannot format numbers -->
-    <string name="tile_name" translatable="false">Dahua %1$d</string>
-    <string name="tile_label_1" translatable="false">Dahua 1</string>
-    <string name="tile_label_2" translatable="false">Dahua 2</string>
-    <string name="tile_label_3" translatable="false">Dahua 3</string>
-    <string name="tile_label_4" translatable="false">Dahua 4</string>
-    <string name="tile_label_5" translatable="false">Dahua 5</string>
-    <string name="tile_label_6" translatable="false">Dahua 6</string>
-    <string name="tile_label_7" translatable="false">Dahua 7</string>
-    <string name="tile_label_8" translatable="false">Dahua 8</string>
-    <string name="tile_label_9" translatable="false">Dahua 9</string>
-    <string name="tile_label_10" translatable="false">Dahua 10</string>
-    <string name="tile_label_11" translatable="false">Dahua 11</string>
-    <string name="tile_label_12" translatable="false">Dahua 12</string>
-    <string name="tile_label_13" translatable="false">Dahua 13</string>
-    <string name="tile_label_14" translatable="false">Dahua 14</string>
-    <string name="tile_label_15" translatable="false">Dahua 15</string>
-    <string name="tile_label_16" translatable="false">Dahua 16</string>
-    <string name="tile_label_17" translatable="false">Dahua 17</string>
-    <string name="tile_label_18" translatable="false">Dahua 18</string>
-    <string name="tile_label_19" translatable="false">Dahua 19</string>
-    <string name="tile_label_20" translatable="false">Dahua 20</string>
-    <string name="tile_label_21" translatable="false">Dahua 21</string>
-    <string name="tile_label_22" translatable="false">Dahua 22</string>
-    <string name="tile_label_23" translatable="false">Dahua 23</string>
-    <string name="tile_label_24" translatable="false">Dahua 24</string>
-    <string name="tile_label_25" translatable="false">Dahua 25</string>
+    <string name="tile_name">Tile %1$d</string>
+    <string name="tile_label_1">Tile 1</string>
+    <string name="tile_label_2">Tile 2</string>
+    <string name="tile_label_3">Tile 3</string>
+    <string name="tile_label_4">Tile 4</string>
+    <string name="tile_label_5">Tile 5</string>
+    <string name="tile_label_6">Tile 6</string>
+    <string name="tile_label_7">Tile 7</string>
+    <string name="tile_label_8">Tile 8</string>
+    <string name="tile_label_9">Tile 9</string>
+    <string name="tile_label_10">Tile 10</string>
+    <string name="tile_label_11">Tile 11</string>
+    <string name="tile_label_12">Tile 12</string>
+    <string name="tile_label_13">Tile 13</string>
+    <string name="tile_label_14">Tile 14</string>
+    <string name="tile_label_15">Tile 15</string>
+    <string name="tile_label_16">Tile 16</string>
+    <string name="tile_label_17">Tile 17</string>
+    <string name="tile_label_18">Tile 18</string>
+    <string name="tile_label_19">Tile 19</string>
+    <string name="tile_label_20">Tile 20</string>
+    <string name="tile_label_21">Tile 21</string>
+    <string name="tile_label_22">Tile 22</string>
+    <string name="tile_label_23">Tile 23</string>
+    <string name="tile_label_24">Tile 24</string>
+    <string name="tile_label_25">Tile 25</string>
     <string name="state_locked">Locked</string>
     <string name="state_unlocked">Unlocked</string>
+    <string name="menu_export">Export devices</string>
+    <string name="menu_import">Import devices</string>
+    <string name="auth_subtitle_export">To export the credentials</string>
+    <string name="auth_subtitle_import">To save the imported credentials</string>
+    <string name="backup_hint">The file contains your credentials: anyone who has it and knows the passphrase can open the doors. Use at least %d characters. A forgotten passphrase cannot be recovered.</string>
+    <string name="backup_passphrase">Passphrase</string>
+    <string name="backup_passphrase_repeat">Repeat passphrase</string>
+    <string name="backup_exported">Devices exported: %d</string>
+    <string name="backup_imported">Devices imported: %d</string>
+    <string name="backup_wrong_passphrase">Wrong passphrase, or not a valid backup file</string>
+    <string name="backup_failed">The operation failed</string>
+    <string name="menu_privacy">Privacy policy</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_general">General</string>
+    <string name="settings_about">About</string>
+    <string name="about_source">Source code on GitHub</string>
+    <string name="about_author">Developer</string>
+    <string name="about_version">Version</string>
 </resources>

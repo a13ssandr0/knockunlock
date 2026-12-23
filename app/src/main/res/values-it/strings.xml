@@ -70,19 +70,19 @@
 
     <!-- Tile configuration -->
     <string name="tiles_title">Riquadri di Impostazioni rapide</string>
-    <string name="tiles_info">Aggiungi i riquadri «Dahua N» dalle Impostazioni rapide di Android (icona a forma di matita) e assegna qui a ciascuno una o più porte.</string>
+    <string name="tiles_info">Aggiungi i riquadri «Riquadro N» dalle Impostazioni rapide di Android (icona a forma di matita) e assegna qui a ciascuno una o più porte.</string>
     <string name="tile_not_configured">Non configurato</string>
     <string name="tile_summary">%1$s (%2$s)</string>
     <string name="tile_summary_removed">%1$s (rimossa)</string>
     <string name="tile_no_doors_title">Nessuna porta disponibile</string>
     <string name="tile_no_doors_body">Per configurare un riquadro devi prima aggiungere una centralina con almeno una porta visibile. Torna all’elenco e tocca «Aggiungi dispositivo».</string>
-    <string name="tile_dialog_title">Dahua %1$d: quali porte apre?</string>
+    <string name="tile_dialog_title">Riquadro %1$d: quali porte apre?</string>
 
     <!-- Widget (short texts: they must fit a single column) -->
     <string name="widget_description">Apre una porta con un tocco</string>
     <string name="widget_config_title">Scegli la porta del widget</string>
     <string name="widget_no_doors">Nessuna porta disponibile: aggiungi prima un dispositivo nell’app.</string>
-    <string name="widget_open_app">Apri Dahua Control</string>
+    <string name="widget_open_app">Apri Knock Unlock</string>
     <string name="widget_setup">Configura</string>
     <string name="widget_tap_to_choose">Tocca per scegliere</string>
     <string name="widget_choose_door">Scegli porta</string>
@@ -132,4 +132,48 @@
     <string name="err_credentials_unreadable">Credenziali non leggibili</string>
     <string name="state_locked">Bloccato</string>
     <string name="state_unlocked">Sbloccato</string>
+    <string name="menu_export">Esporta dispositivi</string>
+    <string name="menu_import">Importa dispositivi</string>
+    <string name="auth_subtitle_export">Per esportare le credenziali</string>
+    <string name="auth_subtitle_import">Per salvare le credenziali importate</string>
+    <string name="backup_hint">Il file contiene le credenziali: chi lo ha e conosce la passphrase può aprire le porte. Usa almeno %d caratteri. Una passphrase dimenticata non si può recuperare.</string>
+    <string name="backup_passphrase">Passphrase</string>
+    <string name="backup_passphrase_repeat">Ripeti la passphrase</string>
+    <string name="backup_exported">Dispositivi esportati: %d</string>
+    <string name="backup_imported">Dispositivi importati: %d</string>
+    <string name="backup_wrong_passphrase">Passphrase errata o file di backup non valido</string>
+    <string name="backup_failed">Operazione non riuscita</string>
+    <string name="menu_privacy">Informativa sulla privacy</string>
+    <string name="tile_name">Riquadro %1$d</string>
+    <string name="tile_label_1">Riquadro 1</string>
+    <string name="tile_label_2">Riquadro 2</string>
+    <string name="tile_label_3">Riquadro 3</string>
+    <string name="tile_label_4">Riquadro 4</string>
+    <string name="tile_label_5">Riquadro 5</string>
+    <string name="tile_label_6">Riquadro 6</string>
+    <string name="tile_label_7">Riquadro 7</string>
+    <string name="tile_label_8">Riquadro 8</string>
+    <string name="tile_label_9">Riquadro 9</string>
+    <string name="tile_label_10">Riquadro 10</string>
+    <string name="tile_label_11">Riquadro 11</string>
+    <string name="tile_label_12">Riquadro 12</string>
+    <string name="tile_label_13">Riquadro 13</string>
+    <string name="tile_label_14">Riquadro 14</string>
+    <string name="tile_label_15">Riquadro 15</string>
+    <string name="tile_label_16">Riquadro 16</string>
+    <string name="tile_label_17">Riquadro 17</string>
+    <string name="tile_label_18">Riquadro 18</string>
+    <string name="tile_label_19">Riquadro 19</string>
+    <string name="tile_label_20">Riquadro 20</string>
+    <string name="tile_label_21">Riquadro 21</string>
+    <string name="tile_label_22">Riquadro 22</string>
+    <string name="tile_label_23">Riquadro 23</string>
+    <string name="tile_label_24">Riquadro 24</string>
+    <string name="tile_label_25">Riquadro 25</string>
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_general">Generali</string>
+    <string name="settings_about">Informazioni</string>
+    <string name="about_source">Codice sorgente su GitHub</string>
+    <string name="about_author">Sviluppatore</string>
+    <string name="about_version">Versione</string>
 </resources>

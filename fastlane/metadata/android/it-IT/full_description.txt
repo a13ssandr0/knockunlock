@@ -1,0 +1,13 @@
+Apri le porte della tua centralina di controllo accessi Dahua dal telefono, in rete locale o tramite VPN.
+
+• Le porte vengono rilevate automaticamente
+• Widget per la schermata Home e riquadri delle Impostazioni rapide
+• Nome utente e password cifrati sul telefono e protetti da impronta o blocco schermo
+• Esportazione e importazione cifrata delle centraline
+• Nessun account, nessuna pubblicità, nessun tracciamento
+
+Per provarla senza hardware, aggiungi un dispositivo con indirizzo "demo" (utente e password a piacere).
+
+Il protocollo della centralina non è cifrato: usala su una rete fidata o tramite VPN. Usala solo con centraline che sei autorizzato a comandare.
+
+Knock Unlock è un progetto indipendente: non è affiliato a Zhejiang Dahua Technology Co., Ltd., né approvato o supportato da questa. "Dahua" è un marchio del rispettivo proprietario, citato solo per indicare la compatibilità.

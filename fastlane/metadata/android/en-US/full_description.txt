@@ -1,0 +1,13 @@
+Open the doors of your Dahua access controller from your phone, over your local network or a VPN.
+
+• Doors are discovered automatically
+• Home screen widgets and quick settings tiles
+• Username and password encrypted on the phone and protected by fingerprint or screen lock
+• Encrypted export and import of your controllers
+• No account, no ads, no tracking
+
+To try it without hardware, add a device with address "demo" (any username and password).
+
+The controller protocol is not encrypted: use it on a network you trust or through a VPN. Only use it with controllers you are authorised to operate.
+
+Knock Unlock is an independent project. It is not affiliated with, endorsed by or supported by Zhejiang Dahua Technology Co., Ltd. "Dahua" is a trademark of its owner and is used only to describe compatibility.

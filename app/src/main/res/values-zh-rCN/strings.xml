@@ -66,19 +66,19 @@
 
     <!-- Tile configuration -->
     <string name="tiles_title">快捷设置功能块</string>
-    <string name="tiles_info">在 Android 快捷设置中（铅笔图标）添加“Dahua N”功能块，然后在此为每个功能块分配一扇或多扇门。</string>
+    <string name="tiles_info">在 Android 快捷设置中（铅笔图标）添加“功能块 N”功能块，然后在此为每个功能块分配一扇或多扇门。</string>
     <string name="tile_not_configured">未设置</string>
     <string name="tile_summary">%1$s（%2$s）</string>
     <string name="tile_summary_removed">%1$s（已移除）</string>
     <string name="tile_no_doors_title">没有可用的门</string>
     <string name="tile_no_doors_body">要设置功能块，请先添加至少有一扇可见门的控制器。返回列表，然后点按“添加设备”。</string>
-    <string name="tile_dialog_title">Dahua %1$d：用来打开哪些门？</string>
+    <string name="tile_dialog_title">功能块 %1$d：用来打开哪些门？</string>
 
     <!-- Widget (short texts: they must fit a single column) -->
     <string name="widget_description">点按一下即可开门</string>
     <string name="widget_config_title">选择此微件要打开的门</string>
     <string name="widget_no_doors">没有可用的门：请先在应用中添加设备。</string>
-    <string name="widget_open_app">打开 Dahua Control</string>
+    <string name="widget_open_app">打开 Knock Unlock</string>
     <string name="widget_setup">设置</string>
     <string name="widget_tap_to_choose">点按选择</string>
     <string name="widget_choose_door">选择门</string>
@@ -126,4 +126,48 @@
     <string name="err_credentials_unreadable">无法读取登录凭据</string>
     <string name="state_locked">已锁定</string>
     <string name="state_unlocked">已解锁</string>
+    <string name="menu_export">导出设备</string>
+    <string name="menu_import">导入设备</string>
+    <string name="auth_subtitle_export">用于导出登录凭据</string>
+    <string name="auth_subtitle_import">用于保存导入的登录凭据</string>
+    <string name="backup_hint">该文件包含您的登录凭据：任何拿到文件并知道密码短语的人都可以开门。请至少使用 %d 个字符。忘记密码短语后无法找回。</string>
+    <string name="backup_passphrase">密码短语</string>
+    <string name="backup_passphrase_repeat">再次输入密码短语</string>
+    <string name="backup_exported">已导出设备：%d</string>
+    <string name="backup_imported">已导入设备：%d</string>
+    <string name="backup_wrong_passphrase">密码短语错误，或备份文件无效</string>
+    <string name="backup_failed">操作失败</string>
+    <string name="menu_privacy">隐私权政策</string>
+    <string name="tile_name">功能块 %1$d</string>
+    <string name="tile_label_1">功能块 1</string>
+    <string name="tile_label_2">功能块 2</string>
+    <string name="tile_label_3">功能块 3</string>
+    <string name="tile_label_4">功能块 4</string>
+    <string name="tile_label_5">功能块 5</string>
+    <string name="tile_label_6">功能块 6</string>
+    <string name="tile_label_7">功能块 7</string>
+    <string name="tile_label_8">功能块 8</string>
+    <string name="tile_label_9">功能块 9</string>
+    <string name="tile_label_10">功能块 10</string>
+    <string name="tile_label_11">功能块 11</string>
+    <string name="tile_label_12">功能块 12</string>
+    <string name="tile_label_13">功能块 13</string>
+    <string name="tile_label_14">功能块 14</string>
+    <string name="tile_label_15">功能块 15</string>
+    <string name="tile_label_16">功能块 16</string>
+    <string name="tile_label_17">功能块 17</string>
+    <string name="tile_label_18">功能块 18</string>
+    <string name="tile_label_19">功能块 19</string>
+    <string name="tile_label_20">功能块 20</string>
+    <string name="tile_label_21">功能块 21</string>
+    <string name="tile_label_22">功能块 22</string>
+    <string name="tile_label_23">功能块 23</string>
+    <string name="tile_label_24">功能块 24</string>
+    <string name="tile_label_25">功能块 25</string>
+    <string name="settings_title">设置</string>
+    <string name="settings_general">通用</string>
+    <string name="settings_about">关于</string>
+    <string name="about_source">GitHub 上的源代码</string>
+    <string name="about_author">开发者</string>
+    <string name="about_version">版本</string>
 </resources>
