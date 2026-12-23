@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DEBUG build only: command to try out the widget's look. It does not exist in the release build. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <receiver
+            android:name=".debug.WidgetPreviewReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="io.github.a13ssandr0.dahuactl.debug.WIDGET_PREVIEW" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Generic actions -->
+    <string name="action_ok">Aceptar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_open">Abrir</string>
+    <string name="action_show">Mostrar</string>
+    <string name="action_hide">Ocultar</string>
+    <string name="error_generic">Error</string>
+
+    <!-- Biometric prompt -->
+    <string name="auth_title">Confirma tu identidad</string>
+    <string name="auth_subtitle_open">Para abrir la puerta</string>
+    <string name="auth_subtitle_unlock">Para desbloquear la aplicación</string>
+    <string name="auth_subtitle_use">Para usar las credenciales en el controlador</string>
+    <string name="auth_subtitle_edit">Para ver y editar las credenciales</string>
+    <string name="auth_subtitle_save">Para guardar los cambios</string>
+    <string name="auth_subtitle_delete">Para eliminar el dispositivo</string>
+
+    <!-- Doors -->
+    <string name="door_default_name">Puerta %1$d</string>
+
+    <!-- Device list -->
+    <string name="cd_configure_tiles">Configurar recuadros</string>
+    <string name="cd_lock_now">Bloquear ahora</string>
+    <string name="cd_unlock">Desbloquear</string>
+    <string name="snack_locked">Aplicación bloqueada</string>
+    <plurals name="snack_unlocked">
+        <item quantity="one">Desbloqueada durante %d minuto</item>
+        <item quantity="many">Desbloqueada durante %d minutos</item>
+        <item quantity="other">Desbloqueada durante %d minutos</item>
+    </plurals>
+    <string name="fab_add_device">Añadir dispositivo</string>
+    <string name="empty_devices">No hay dispositivos.\nAñade un controlador con el botón de abajo: las puertas se detectan automáticamente.</string>
+    <string name="device_no_doors_hint">No hay puertas: abre Editar y toca «Actualizar puertas».</string>
+
+    <!-- Device edit -->
+    <string name="title_new_device">Nuevo dispositivo</string>
+    <string name="title_edit_device">Editar dispositivo</string>
+    <string name="fill_all_fields">Introduce el nombre, la dirección, un puerto válido, el usuario y la contraseña</string>
+    <string name="field_name">Nombre</string>
+    <string name="field_host">Dirección IP</string>
+    <string name="field_port">Puerto</string>
+    <string name="field_user">Usuario</string>
+    <string name="field_password">Contraseña</string>
+    <string name="doors_title">Puertas</string>
+    <string name="refresh_doors">Actualizar puertas</string>
+    <plurals name="doors_found">
+        <item quantity="one">%d puerta encontrada</item>
+        <item quantity="many">%d puertas encontradas</item>
+        <item quantity="other">%d puertas encontradas</item>
+    </plurals>
+    <string name="doors_hint">Las puertas se leen del controlador al guardar o con «Actualizar puertas».</string>
+    <string name="door_label_field">Etiqueta (%1$s)</string>
+    <string name="door_hidden">Oculta</string>
+    <string name="save_busy">Espera…</string>
+    <string name="delete_device">Eliminar dispositivo</string>
+    <string name="secrets_error">%1$s. Vuelve atrás e inténtalo de nuevo, o introduce otra vez el usuario y la contraseña.</string>
+    <string name="cannot_save_credentials">No se han podido guardar las credenciales</string>
+    <string name="saved_title">Dispositivo guardado</string>
+    <string name="saved_reason_hint">%1$s. Comprueba el usuario y la contraseña.</string>
+    <string name="saved_body">%1$s\n\nLas puertas no se han actualizado. Puedes corregir los datos ahora o volver a intentarlo más tarde con «Actualizar puertas».</string>
+    <string name="delete_title">¿Eliminar el dispositivo?</string>
+    <string name="delete_body">También se eliminarán las credenciales guardadas.</string>
+
+    <!-- Tile configuration -->
+    <string name="tiles_title">Recuadros de ajustes rápidos</string>
+    <string name="tiles_info">Añade los recuadros «Dahua N» desde los ajustes rápidos de Android (icono del lápiz) y asigna aquí una o varias puertas a cada uno.</string>
+    <string name="tile_not_configured">Sin configurar</string>
+    <string name="tile_summary">%1$s (%2$s)</string>
+    <string name="tile_summary_removed">%1$s (eliminada)</string>
+    <string name="tile_no_doors_title">No hay puertas disponibles</string>
+    <string name="tile_no_doors_body">Para configurar un recuadro, primero tienes que añadir un controlador con al menos una puerta visible. Vuelve a la lista y toca «Añadir dispositivo».</string>
+    <string name="tile_dialog_title">Dahua %1$d: ¿qué puertas abre?</string>
+
+    <!-- Widget (short texts: they must fit a single column) -->
+    <string name="widget_description">Abre una puerta con un toque</string>
+    <string name="widget_config_title">Elige la puerta del widget</string>
+    <string name="widget_no_doors">No hay puertas disponibles: añade primero un dispositivo en la aplicación.</string>
+    <string name="widget_open_app">Abrir Dahua Control</string>
+    <string name="widget_setup">Configurar</string>
+    <string name="widget_tap_to_choose">Toca para elegir</string>
+    <string name="widget_choose_door">Elegir puerta</string>
+    <string name="widget_connecting">Conectando</string>
+    <string name="widget_connecting_attempt">Conectando %1$s</string>
+    <string name="widget_attempt">Intento %1$s</string>
+    <string name="widget_auth">Accediendo…</string>
+    <string name="widget_unlocked">Desbloqueada</string>
+    <string name="widget_unreachable">Inaccesible</string>
+    <string name="widget_credentials">Credenciales erróneas</string>
+    <string name="widget_error">Error</string>
+
+    <!-- Opening result and errors (snackbars, toasts, dialogs) -->
+    <string name="err_no_doors_configured">No hay puertas configuradas</string>
+    <string name="err_open_in_progress">Ya se está abriendo una puerta</string>
+    <string name="err_app_locked">Aplicación bloqueada: vuelve a confirmar tu identidad</string>
+    <string name="err_cannot_instantiate_door">El controlador no puede acceder a la puerta %1$d</string>
+    <string name="err_door_rejected">%1$s: puerta %2$d rechazada</string>
+    <string name="err_door_rejected_short">Puerta rechazada</string>
+    <string name="err_device_prefixed">%1$s: %2$s</string>
+    <string name="result_sent_one">Orden enviada</string>
+    <string name="result_sent_many">Orden enviada a %1$d puertas</string>
+    <plurals name="result_partial">
+        <item quantity="one">Enviado a %1$d puerta; problemas: %2$s</item>
+        <item quantity="many">Enviado a %1$d puertas; problemas: %2$s</item>
+        <item quantity="other">Enviado a %1$d puertas; problemas: %2$s</item>
+    </plurals>
+    <string name="result_failed_default">Orden no ejecutada</string>
+    <string name="err_timeout_connect">%1$s no responde (tiempo de conexión agotado): comprueba la conexión Wi-Fi o la VPN</string>
+    <string name="err_no_route_vpn">No hay ruta a %1$s: ¿la VPN está desactivada o es otra red?</string>
+    <string name="err_refused">%1$s ha rechazado la conexión</string>
+    <string name="err_net_unreachable">No hay ruta a %1$s (red inaccesible): ¿la VPN está desactivada o es otra red?</string>
+    <string name="err_network_to">Error de red con %1$s: %2$s</string>
+    <string name="err_read_timeout">%1$s ha dejado de responder (tiempo de lectura agotado): conexión lenta o inestable</string>
+    <string name="err_network_generic">Error de red</string>
+    <string name="err_unexpected_response">Respuesta inesperada del controlador</string>
+    <string name="err_credentials_rejected">Credenciales rechazadas</string>
+    <string name="err_encryption_unsupported">Método de cifrado no admitido: %1$s</string>
+    <string name="err_no_doors_reported">El controlador no ha indicado ninguna puerta</string>
+    <string name="err_bad_magic">Respuesta no válida del controlador (formato desconocido)</string>
+    <string name="err_bad_length">Respuesta no válida del controlador (longitud %1$d)</string>
+    <string name="err_device_missing">Dispositivo no encontrado</string>
+    <string name="err_credentials_not_saved">Credenciales no guardadas</string>
+    <string name="err_auth_expired">La autenticación ha caducado: inténtalo de nuevo</string>
+    <string name="err_credentials_undecryptable">No se pueden descifrar las credenciales (se ha quitado o cambiado el bloqueo de pantalla, o los datos están dañados): tienes que volver a introducirlas</string>
+    <string name="err_save_failed">No se han podido guardar los datos</string>
+    <string name="err_credentials_unreadable">No se pueden leer las credenciales</string>
+</resources>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Generic actions -->
+    <string name="action_ok">确定</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_delete">删除</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_back">返回</string>
+    <string name="action_open">开门</string>
+    <string name="action_show">显示</string>
+    <string name="action_hide">隐藏</string>
+    <string name="error_generic">出错了</string>
+
+    <!-- Biometric prompt -->
+    <string name="auth_title">验证您的身份</string>
+    <string name="auth_subtitle_open">用于开门</string>
+    <string name="auth_subtitle_unlock">用于解锁应用</string>
+    <string name="auth_subtitle_use">用于向控制器提交登录凭据</string>
+    <string name="auth_subtitle_edit">用于查看和编辑登录凭据</string>
+    <string name="auth_subtitle_save">用于保存更改</string>
+    <string name="auth_subtitle_delete">用于删除设备</string>
+
+    <!-- Doors -->
+    <string name="door_default_name">门 %1$d</string>
+
+    <!-- Device list -->
+    <string name="cd_configure_tiles">设置功能块</string>
+    <string name="cd_lock_now">立即锁定</string>
+    <string name="cd_unlock">解锁</string>
+    <string name="snack_locked">应用已锁定</string>
+    <plurals name="snack_unlocked">
+        <item quantity="other">已解锁 %d 分钟</item>
+    </plurals>
+    <string name="fab_add_device">添加设备</string>
+    <string name="empty_devices">没有设备。\n点按下方按钮添加控制器，系统会自动识别门。</string>
+    <string name="device_no_doors_hint">没有门：请打开“编辑”，然后点按“刷新门列表”。</string>
+
+    <!-- Device edit -->
+    <string name="title_new_device">新设备</string>
+    <string name="title_edit_device">编辑设备</string>
+    <string name="fill_all_fields">请填写名称、地址、有效端口、用户名和密码</string>
+    <string name="field_name">名称</string>
+    <string name="field_host">IP 地址</string>
+    <string name="field_port">端口</string>
+    <string name="field_user">用户名</string>
+    <string name="field_password">密码</string>
+    <string name="doors_title">门</string>
+    <string name="refresh_doors">刷新门列表</string>
+    <plurals name="doors_found">
+        <item quantity="other">找到 %d 扇门</item>
+    </plurals>
+    <string name="doors_hint">保存时或点按“刷新门列表”时，会从控制器读取门列表。</string>
+    <string name="door_label_field">标签（%1$s）</string>
+    <string name="door_hidden">已隐藏</string>
+    <string name="save_busy">请稍候…</string>
+    <string name="delete_device">删除设备</string>
+    <string name="secrets_error">%1$s。请返回重试，或重新输入用户名和密码。</string>
+    <string name="cannot_save_credentials">无法保存登录凭据</string>
+    <string name="saved_title">设备已保存</string>
+    <string name="saved_reason_hint">%1$s。请检查用户名和密码。</string>
+    <string name="saved_body">%1$s\n\n门列表未更新。您可以现在修改信息，或稍后通过“刷新门列表”重试。</string>
+    <string name="delete_title">要删除该设备吗？</string>
+    <string name="delete_body">已保存的登录凭据也会一并删除。</string>
+
+    <!-- Tile configuration -->
+    <string name="tiles_title">快捷设置功能块</string>
+    <string name="tiles_info">在 Android 快捷设置中（铅笔图标）添加“Dahua N”功能块，然后在此为每个功能块分配一扇或多扇门。</string>
+    <string name="tile_not_configured">未设置</string>
+    <string name="tile_summary">%1$s（%2$s）</string>
+    <string name="tile_summary_removed">%1$s（已移除）</string>
+    <string name="tile_no_doors_title">没有可用的门</string>
+    <string name="tile_no_doors_body">要设置功能块，请先添加至少有一扇可见门的控制器。返回列表，然后点按“添加设备”。</string>
+    <string name="tile_dialog_title">Dahua %1$d：用来打开哪些门？</string>
+
+    <!-- Widget (short texts: they must fit a single column) -->
+    <string name="widget_description">点按一下即可开门</string>
+    <string name="widget_config_title">选择此微件要打开的门</string>
+    <string name="widget_no_doors">没有可用的门：请先在应用中添加设备。</string>
+    <string name="widget_open_app">打开 Dahua Control</string>
+    <string name="widget_setup">设置</string>
+    <string name="widget_tap_to_choose">点按选择</string>
+    <string name="widget_choose_door">选择门</string>
+    <string name="widget_connecting">正在连接</string>
+    <string name="widget_connecting_attempt">正在连接 %1$s</string>
+    <string name="widget_attempt">第 %1$s 次尝试</string>
+    <string name="widget_auth">正在登录…</string>
+    <string name="widget_unlocked">已解锁</string>
+    <string name="widget_unreachable">无法连接</string>
+    <string name="widget_credentials">凭据错误</string>
+    <string name="widget_error">出错了</string>
+
+    <!-- Opening result and errors (snackbars, toasts, dialogs) -->
+    <string name="err_no_doors_configured">未配置任何门</string>
+    <string name="err_open_in_progress">正在开门中，请稍候</string>
+    <string name="err_app_locked">应用已锁定：请重新验证身份</string>
+    <string name="err_cannot_instantiate_door">控制器无法访问门 %1$d</string>
+    <string name="err_door_rejected">%1$s：门 %2$d 被拒绝</string>
+    <string name="err_door_rejected_short">开门被拒绝</string>
+    <string name="err_device_prefixed">%1$s：%2$s</string>
+    <string name="result_sent_one">指令已发送</string>
+    <string name="result_sent_many">指令已发送到 %1$d 扇门</string>
+    <plurals name="result_partial">
+        <item quantity="other">已发送到 %1$d 扇门；问题：%2$s</item>
+    </plurals>
+    <string name="result_failed_default">指令未执行</string>
+    <string name="err_timeout_connect">%1$s 无响应（连接超时）：请检查 Wi-Fi 或 VPN</string>
+    <string name="err_no_route_vpn">无法路由到 %1$s：VPN 未开启或网络不对？</string>
+    <string name="err_refused">%1$s 拒绝了连接</string>
+    <string name="err_net_unreachable">无法路由到 %1$s（网络不可达）：VPN 未开启或网络不对？</string>
+    <string name="err_network_to">连接 %1$s 时网络出错：%2$s</string>
+    <string name="err_read_timeout">%1$s 停止响应（读取超时）：连接缓慢或不稳定</string>
+    <string name="err_network_generic">网络错误</string>
+    <string name="err_unexpected_response">控制器返回了意外的响应</string>
+    <string name="err_credentials_rejected">登录凭据被拒绝</string>
+    <string name="err_encryption_unsupported">不支持的加密方式：%1$s</string>
+    <string name="err_no_doors_reported">控制器未报告任何门</string>
+    <string name="err_bad_magic">控制器响应无效（格式未知）</string>
+    <string name="err_bad_length">控制器响应无效（长度 %1$d）</string>
+    <string name="err_device_missing">找不到设备</string>
+    <string name="err_credentials_not_saved">未保存登录凭据</string>
+    <string name="err_auth_expired">身份验证已过期：请重试</string>
+    <string name="err_credentials_undecryptable">无法解密登录凭据（屏幕锁定已移除或更改，或数据已损坏）：需要重新输入</string>
+    <string name="err_save_failed">无法保存数据</string>
+    <string name="err_credentials_unreadable">无法读取登录凭据</string>
+</resources>

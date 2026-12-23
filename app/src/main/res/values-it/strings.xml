@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Generic actions -->
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="action_save">Salva</string>
+    <string name="action_delete">Elimina</string>
+    <string name="action_edit">Modifica</string>
+    <string name="action_back">Indietro</string>
+    <string name="action_open">Apri</string>
+    <string name="action_show">Mostra</string>
+    <string name="action_hide">Nascondi</string>
+    <string name="error_generic">Errore</string>
+
+    <!-- Biometric prompt -->
+    <string name="auth_title">Conferma la tua identità</string>
+    <string name="auth_subtitle_open">Per aprire la porta</string>
+    <string name="auth_subtitle_unlock">Per sbloccare l’app</string>
+    <string name="auth_subtitle_use">Per usare le credenziali sulla centralina</string>
+    <string name="auth_subtitle_edit">Per vedere e modificare le credenziali</string>
+    <string name="auth_subtitle_save">Per salvare le modifiche</string>
+    <string name="auth_subtitle_delete">Per eliminare il dispositivo</string>
+
+    <!-- Doors -->
+    <string name="door_default_name">Porta %1$d</string>
+
+    <!-- Device list -->
+    <string name="cd_configure_tiles">Configura i riquadri</string>
+    <string name="cd_lock_now">Blocca ora</string>
+    <string name="cd_unlock">Sblocca</string>
+    <string name="snack_locked">App bloccata</string>
+    <plurals name="snack_unlocked">
+        <item quantity="one">Sbloccata per %d minuto</item>
+        <item quantity="many">Sbloccata per %d minuti</item>
+        <item quantity="other">Sbloccata per %d minuti</item>
+    </plurals>
+    <string name="fab_add_device">Aggiungi dispositivo</string>
+    <string name="empty_devices">Nessun dispositivo.\nAggiungi una centralina con il pulsante in basso: le porte vengono rilevate automaticamente.</string>
+    <string name="device_no_doors_hint">Nessuna porta: apri Modifica e tocca «Aggiorna porte».</string>
+
+    <!-- Device edit -->
+    <string name="title_new_device">Nuovo dispositivo</string>
+    <string name="title_edit_device">Modifica dispositivo</string>
+    <string name="fill_all_fields">Compila nome, indirizzo, una porta valida, nome utente e password</string>
+    <string name="field_name">Nome</string>
+    <string name="field_host">Indirizzo IP</string>
+    <string name="field_port">Porta</string>
+    <string name="field_user">Nome utente</string>
+    <string name="field_password">Password</string>
+    <string name="doors_title">Porte</string>
+    <string name="refresh_doors">Aggiorna porte</string>
+    <plurals name="doors_found">
+        <item quantity="one">%d porta trovata</item>
+        <item quantity="many">%d porte trovate</item>
+        <item quantity="other">%d porte trovate</item>
+    </plurals>
+    <string name="doors_hint">Le porte vengono lette dalla centralina al salvataggio o con «Aggiorna porte».</string>
+    <string name="door_label_field">Etichetta (%1$s)</string>
+    <string name="door_hidden">Nascosta</string>
+    <string name="save_busy">Attendere…</string>
+    <string name="delete_device">Elimina dispositivo</string>
+    <string name="secrets_error">%1$s. Torna indietro e riprova, oppure reinserisci nome utente e password.</string>
+    <string name="cannot_save_credentials">Impossibile salvare le credenziali</string>
+    <string name="saved_title">Dispositivo salvato</string>
+    <string name="saved_reason_hint">%1$s. Controlla nome utente e password.</string>
+    <string name="saved_body">%1$s\n\nLe porte non sono state aggiornate. Puoi correggere i dati ora o riprovare più tardi con «Aggiorna porte».</string>
+    <string name="delete_title">Eliminare il dispositivo?</string>
+    <string name="delete_body">Verranno rimosse anche le credenziali salvate.</string>
+
+    <!-- Tile configuration -->
+    <string name="tiles_title">Riquadri di Impostazioni rapide</string>
+    <string name="tiles_info">Aggiungi i riquadri «Dahua N» dalle Impostazioni rapide di Android (icona a forma di matita) e assegna qui a ciascuno una o più porte.</string>
+    <string name="tile_not_configured">Non configurato</string>
+    <string name="tile_summary">%1$s (%2$s)</string>
+    <string name="tile_summary_removed">%1$s (rimossa)</string>
+    <string name="tile_no_doors_title">Nessuna porta disponibile</string>
+    <string name="tile_no_doors_body">Per configurare un riquadro devi prima aggiungere una centralina con almeno una porta visibile. Torna all’elenco e tocca «Aggiungi dispositivo».</string>
+    <string name="tile_dialog_title">Dahua %1$d: quali porte apre?</string>
+
+    <!-- Widget (short texts: they must fit a single column) -->
+    <string name="widget_description">Apre una porta con un tocco</string>
+    <string name="widget_config_title">Scegli la porta del widget</string>
+    <string name="widget_no_doors">Nessuna porta disponibile: aggiungi prima un dispositivo nell’app.</string>
+    <string name="widget_open_app">Apri Dahua Control</string>
+    <string name="widget_setup">Configura</string>
+    <string name="widget_tap_to_choose">Tocca per scegliere</string>
+    <string name="widget_choose_door">Scegli porta</string>
+    <string name="widget_connecting">Connessione</string>
+    <string name="widget_connecting_attempt">Connessione %1$s</string>
+    <string name="widget_attempt">Tentativo %1$s</string>
+    <string name="widget_auth">Accesso…</string>
+    <string name="widget_unlocked">Sbloccata</string>
+    <string name="widget_unreachable">Non raggiungibile</string>
+    <string name="widget_credentials">Credenziali errate</string>
+    <string name="widget_error">Errore</string>
+
+    <!-- Opening result and errors (snackbars, toasts, dialogs) -->
+    <string name="err_no_doors_configured">Nessuna porta configurata</string>
+    <string name="err_open_in_progress">Apertura di una porta già in corso</string>
+    <string name="err_app_locked">App bloccata: ripeti la verifica</string>
+    <string name="err_cannot_instantiate_door">La centralina non riesce ad accedere alla porta %1$d</string>
+    <string name="err_door_rejected">%1$s: porta %2$d rifiutata</string>
+    <string name="err_door_rejected_short">Porta rifiutata</string>
+    <string name="err_device_prefixed">%1$s: %2$s</string>
+    <string name="result_sent_one">Comando inviato</string>
+    <string name="result_sent_many">Comando inviato a %1$d porte</string>
+    <plurals name="result_partial">
+        <item quantity="one">Inviato a %1$d porta; problemi: %2$s</item>
+        <item quantity="many">Inviato a %1$d porte; problemi: %2$s</item>
+        <item quantity="other">Inviato a %1$d porte; problemi: %2$s</item>
+    </plurals>
+    <string name="result_failed_default">Comando non eseguito</string>
+    <string name="err_timeout_connect">%1$s non risponde (timeout di connessione): controlla il Wi-Fi o la VPN</string>
+    <string name="err_no_route_vpn">Nessun percorso verso %1$s: VPN spenta o rete sbagliata?</string>
+    <string name="err_refused">%1$s ha rifiutato la connessione</string>
+    <string name="err_net_unreachable">Nessun percorso verso %1$s (rete non raggiungibile): VPN spenta o rete sbagliata?</string>
+    <string name="err_network_to">Errore di rete verso %1$s: %2$s</string>
+    <string name="err_read_timeout">%1$s ha smesso di rispondere (timeout in lettura): connessione lenta o instabile</string>
+    <string name="err_network_generic">Errore di rete</string>
+    <string name="err_unexpected_response">Risposta inattesa dalla centralina</string>
+    <string name="err_credentials_rejected">Credenziali rifiutate</string>
+    <string name="err_encryption_unsupported">Metodo di cifratura non supportato: %1$s</string>
+    <string name="err_no_doors_reported">La centralina non ha segnalato nessuna porta</string>
+    <string name="err_bad_magic">Risposta non valida dalla centralina (formato sconosciuto)</string>
+    <string name="err_bad_length">Risposta non valida dalla centralina (lunghezza %1$d)</string>
+    <string name="err_device_missing">Dispositivo non trovato</string>
+    <string name="err_credentials_not_saved">Credenziali non salvate</string>
+    <string name="err_auth_expired">Autenticazione scaduta: riprova</string>
+    <string name="err_credentials_undecryptable">Impossibile decifrare le credenziali (blocco schermo rimosso o cambiato, oppure dati danneggiati): vanno reinserite</string>
+    <string name="err_save_failed">Impossibile salvare i dati</string>
+    <string name="err_credentials_unreadable">Credenziali non leggibili</string>
+</resources>

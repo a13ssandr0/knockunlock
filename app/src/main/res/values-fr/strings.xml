@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Generic actions -->
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_edit">Modifier</string>
+    <string name="action_back">Retour</string>
+    <string name="action_open">Ouvrir</string>
+    <string name="action_show">Afficher</string>
+    <string name="action_hide">Masquer</string>
+    <string name="error_generic">Erreur</string>
+
+    <!-- Biometric prompt -->
+    <string name="auth_title">Confirmez votre identité</string>
+    <string name="auth_subtitle_open">Pour ouvrir la porte</string>
+    <string name="auth_subtitle_unlock">Pour déverrouiller l’application</string>
+    <string name="auth_subtitle_use">Pour utiliser les identifiants sur le contrôleur</string>
+    <string name="auth_subtitle_edit">Pour afficher et modifier les identifiants</string>
+    <string name="auth_subtitle_save">Pour enregistrer les modifications</string>
+    <string name="auth_subtitle_delete">Pour supprimer l’appareil</string>
+
+    <!-- Doors -->
+    <string name="door_default_name">Porte %1$d</string>
+
+    <!-- Device list -->
+    <string name="cd_configure_tiles">Configurer les blocs</string>
+    <string name="cd_lock_now">Verrouiller maintenant</string>
+    <string name="cd_unlock">Déverrouiller</string>
+    <string name="snack_locked">Application verrouillée</string>
+    <plurals name="snack_unlocked">
+        <item quantity="one">Déverrouillée pendant %d minute</item>
+        <item quantity="many">Déverrouillée pendant %d minutes</item>
+        <item quantity="other">Déverrouillée pendant %d minutes</item>
+    </plurals>
+    <string name="fab_add_device">Ajouter un appareil</string>
+    <string name="empty_devices">Aucun appareil.\nAjoutez un contrôleur avec le bouton en bas : les portes sont détectées automatiquement.</string>
+    <string name="device_no_doors_hint">Aucune porte : ouvrez Modifier et appuyez sur « Actualiser les portes ».</string>
+
+    <!-- Device edit -->
+    <string name="title_new_device">Nouvel appareil</string>
+    <string name="title_edit_device">Modifier l’appareil</string>
+    <string name="fill_all_fields">Renseignez le nom, l’adresse, un port valide, le nom d’utilisateur et le mot de passe</string>
+    <string name="field_name">Nom</string>
+    <string name="field_host">Adresse IP</string>
+    <string name="field_port">Port</string>
+    <string name="field_user">Nom d’utilisateur</string>
+    <string name="field_password">Mot de passe</string>
+    <string name="doors_title">Portes</string>
+    <string name="refresh_doors">Actualiser les portes</string>
+    <plurals name="doors_found">
+        <item quantity="one">%d porte trouvée</item>
+        <item quantity="many">%d portes trouvées</item>
+        <item quantity="other">%d portes trouvées</item>
+    </plurals>
+    <string name="doors_hint">Les portes sont lues sur le contrôleur à l’enregistrement ou avec « Actualiser les portes ».</string>
+    <string name="door_label_field">Libellé (%1$s)</string>
+    <string name="door_hidden">Masquée</string>
+    <string name="save_busy">Veuillez patienter…</string>
+    <string name="delete_device">Supprimer l’appareil</string>
+    <string name="secrets_error">%1$s. Revenez en arrière et réessayez, ou saisissez à nouveau le nom d’utilisateur et le mot de passe.</string>
+    <string name="cannot_save_credentials">Impossible d’enregistrer les identifiants</string>
+    <string name="saved_title">Appareil enregistré</string>
+    <string name="saved_reason_hint">%1$s. Vérifiez le nom d’utilisateur et le mot de passe.</string>
+    <string name="saved_body">%1$s\n\nLes portes n’ont pas été actualisées. Vous pouvez corriger les informations maintenant ou réessayer plus tard avec « Actualiser les portes ».</string>
+    <string name="delete_title">Supprimer l’appareil ?</string>
+    <string name="delete_body">Les identifiants enregistrés seront également supprimés.</string>
+
+    <!-- Tile configuration -->
+    <string name="tiles_title">Blocs de réglages rapides</string>
+    <string name="tiles_info">Ajoutez les blocs « Dahua N » depuis les réglages rapides d’Android (icône en forme de crayon), puis associez ici une ou plusieurs portes à chacun.</string>
+    <string name="tile_not_configured">Non configuré</string>
+    <string name="tile_summary">%1$s (%2$s)</string>
+    <string name="tile_summary_removed">%1$s (supprimée)</string>
+    <string name="tile_no_doors_title">Aucune porte disponible</string>
+    <string name="tile_no_doors_body">Pour configurer un bloc, ajoutez d’abord un contrôleur avec au moins une porte visible. Revenez à la liste et appuyez sur « Ajouter un appareil ».</string>
+    <string name="tile_dialog_title">Dahua %1$d : quelles portes ouvre-t-il ?</string>
+
+    <!-- Widget (short texts: they must fit a single column) -->
+    <string name="widget_description">Ouvre une porte d’une simple pression</string>
+    <string name="widget_config_title">Choisissez la porte du widget</string>
+    <string name="widget_no_doors">Aucune porte disponible : ajoutez d’abord un appareil dans l’application.</string>
+    <string name="widget_open_app">Ouvrir Dahua Control</string>
+    <string name="widget_setup">Configurer</string>
+    <string name="widget_tap_to_choose">Appuyez pour choisir</string>
+    <string name="widget_choose_door">Choisir la porte</string>
+    <string name="widget_connecting">Connexion</string>
+    <string name="widget_connecting_attempt">Connexion %1$s</string>
+    <string name="widget_attempt">Tentative %1$s</string>
+    <string name="widget_auth">Identification…</string>
+    <string name="widget_unlocked">Déverrouillée</string>
+    <string name="widget_unreachable">Injoignable</string>
+    <string name="widget_credentials">Identifiants erronés</string>
+    <string name="widget_error">Erreur</string>
+
+    <!-- Opening result and errors (snackbars, toasts, dialogs) -->
+    <string name="err_no_doors_configured">Aucune porte configurée</string>
+    <string name="err_open_in_progress">Une ouverture de porte est déjà en cours</string>
+    <string name="err_app_locked">Application verrouillée : confirmez à nouveau votre identité</string>
+    <string name="err_cannot_instantiate_door">Le contrôleur ne peut pas accéder à la porte %1$d</string>
+    <string name="err_door_rejected">%1$s : porte %2$d refusée</string>
+    <string name="err_door_rejected_short">Porte refusée</string>
+    <string name="err_device_prefixed">%1$s : %2$s</string>
+    <string name="result_sent_one">Commande envoyée</string>
+    <string name="result_sent_many">Commande envoyée à %1$d portes</string>
+    <plurals name="result_partial">
+        <item quantity="one">Envoyé à %1$d porte ; problèmes : %2$s</item>
+        <item quantity="many">Envoyé à %1$d portes ; problèmes : %2$s</item>
+        <item quantity="other">Envoyé à %1$d portes ; problèmes : %2$s</item>
+    </plurals>
+    <string name="result_failed_default">Commande non exécutée</string>
+    <string name="err_timeout_connect">%1$s ne répond pas (délai de connexion dépassé) : vérifiez le Wi-Fi ou le VPN</string>
+    <string name="err_no_route_vpn">Aucune route vers %1$s : VPN désactivé ou mauvais réseau ?</string>
+    <string name="err_refused">%1$s a refusé la connexion</string>
+    <string name="err_net_unreachable">Aucune route vers %1$s (réseau inaccessible) : VPN désactivé ou mauvais réseau ?</string>
+    <string name="err_network_to">Erreur réseau vers %1$s : %2$s</string>
+    <string name="err_read_timeout">%1$s a cessé de répondre (délai de lecture dépassé) : connexion lente ou instable</string>
+    <string name="err_network_generic">Erreur réseau</string>
+    <string name="err_unexpected_response">Réponse inattendue du contrôleur</string>
+    <string name="err_credentials_rejected">Identifiants refusés</string>
+    <string name="err_encryption_unsupported">Méthode de chiffrement non prise en charge : %1$s</string>
+    <string name="err_no_doors_reported">Le contrôleur n’a signalé aucune porte</string>
+    <string name="err_bad_magic">Réponse non valide du contrôleur (format inconnu)</string>
+    <string name="err_bad_length">Réponse non valide du contrôleur (longueur %1$d)</string>
+    <string name="err_device_missing">Appareil introuvable</string>
+    <string name="err_credentials_not_saved">Identifiants non enregistrés</string>
+    <string name="err_auth_expired">Authentification expirée : réessayez</string>
+    <string name="err_credentials_undecryptable">Impossible de déchiffrer les identifiants (verrouillage de l’écran supprimé ou modifié, ou données endommagées) : vous devez les saisir à nouveau</string>
+    <string name="err_save_failed">Impossible d’enregistrer les données</string>
+    <string name="err_credentials_unreadable">Identifiants illisibles</string>
+</resources>

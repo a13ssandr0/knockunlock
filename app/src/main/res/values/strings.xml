@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Default language: English. Every user-facing string goes here; translations live in values-*. -->
+<resources>
+    <string name="app_name" translatable="false">Dahua Control</string>
+
+    <!-- Generic actions -->
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_back">Back</string>
+    <string name="action_open">Open</string>
+    <string name="action_show">Show</string>
+    <string name="action_hide">Hide</string>
+    <string name="error_generic">Error</string>
+
+    <!-- Biometric prompt -->
+    <string name="auth_title">Confirm your identity</string>
+    <string name="auth_subtitle_open">To open the door</string>
+    <string name="auth_subtitle_unlock">To unlock the app</string>
+    <string name="auth_subtitle_use">To use the credentials on the controller</string>
+    <string name="auth_subtitle_edit">To view and edit the credentials</string>
+    <string name="auth_subtitle_save">To save the changes</string>
+    <string name="auth_subtitle_delete">To delete the device</string>
+
+    <!-- Doors -->
+    <string name="door_default_name">Door %1$d</string>
+
+    <!-- Device list -->
+    <string name="cd_configure_tiles">Set up tiles</string>
+    <string name="cd_lock_now">Lock now</string>
+    <string name="cd_unlock">Unlock</string>
+    <string name="snack_locked">App locked</string>
+    <plurals name="snack_unlocked">
+        <item quantity="one">Unlocked for %d minute</item>
+        <item quantity="many">Unlocked for %d minutes</item>
+        <item quantity="other">Unlocked for %d minutes</item>
+    </plurals>
+    <string name="fab_add_device">Add device</string>
+    <string name="empty_devices">No devices.\nAdd a controller with the button below: the doors are discovered automatically.</string>
+    <string name="device_no_doors_hint">No doors: open Edit and tap \"Refresh doors\".</string>
+
+    <!-- Device edit -->
+    <string name="title_new_device">New device</string>
+    <string name="title_edit_device">Edit device</string>
+    <string name="fill_all_fields">Fill in name, address, a valid port, username and password</string>
+    <string name="field_name">Name</string>
+    <string name="field_host">IP address</string>
+    <string name="field_port">Port</string>
+    <string name="field_user">Username</string>
+    <string name="field_password">Password</string>
+    <string name="doors_title">Doors</string>
+    <string name="refresh_doors">Refresh doors</string>
+    <plurals name="doors_found">
+        <item quantity="one">%d door found</item>
+        <item quantity="many">%d doors found</item>
+        <item quantity="other">%d doors found</item>
+    </plurals>
+    <string name="doors_hint">Doors are read from the controller when you save, or with \"Refresh doors\".</string>
+    <string name="door_label_field">Label (%1$s)</string>
+    <string name="door_hidden">Hidden</string>
+    <string name="save_busy">Please wait…</string>
+    <string name="delete_device">Delete device</string>
+    <string name="secrets_error">%1$s. Go back and try again, or re-enter username and password.</string>
+    <string name="cannot_save_credentials">Unable to save the credentials</string>
+    <string name="saved_title">Device saved</string>
+    <string name="saved_reason_hint">%1$s. Check username and password.</string>
+    <string name="saved_body">%1$s\n\nThe doors were not updated. You can fix the details now, or try again later with \"Refresh doors\".</string>
+    <string name="delete_title">Delete the device?</string>
+    <string name="delete_body">The saved credentials will be removed too.</string>
+
+    <!-- Tile configuration -->
+    <string name="tiles_title">Quick settings tiles</string>
+    <string name="tiles_info">Add the \"Dahua N\" tiles from Android’s quick settings (pencil icon) and assign one or more doors to each one here.</string>
+    <string name="tile_not_configured">Not set up</string>
+    <string name="tile_summary">%1$s (%2$s)</string>
+    <string name="tile_summary_removed">%1$s (removed)</string>
+    <string name="tile_no_doors_title">No doors available</string>
+    <string name="tile_no_doors_body">To set up a tile you first need to add a controller with at least one visible door. Go back to the list and tap \"Add device\".</string>
+    <string name="tile_dialog_title">Dahua %1$d: which doors does it open?</string>
+
+    <!-- Widget (short texts: they must fit a single column) -->
+    <string name="widget_description">Opens a door with one tap</string>
+    <string name="widget_config_title">Choose the widget’s door</string>
+    <string name="widget_no_doors">No doors available: add a device in the app first.</string>
+    <string name="widget_open_app">Open Dahua Control</string>
+    <string name="widget_setup">Set up</string>
+    <string name="widget_tap_to_choose">Tap to choose</string>
+    <string name="widget_choose_door">Choose door</string>
+    <string name="widget_connecting">Connecting</string>
+    <string name="widget_connecting_attempt">Connecting %1$s</string>
+    <string name="widget_attempt">Attempt %1$s</string>
+    <string name="widget_auth">Signing in…</string>
+    <string name="widget_unlocked">Unlocked</string>
+    <string name="widget_unreachable">Unreachable</string>
+    <string name="widget_credentials">Wrong credentials</string>
+    <string name="widget_error">Error</string>
+
+    <!-- Opening result and errors (snackbars, toasts, dialogs) -->
+    <string name="err_no_doors_configured">No doors configured</string>
+    <string name="err_open_in_progress">A door is already being opened</string>
+    <string name="err_app_locked">App locked: verify your identity again</string>
+    <string name="err_cannot_instantiate_door">The controller cannot access door %1$d</string>
+    <string name="err_door_rejected">%1$s: door %2$d rejected</string>
+    <string name="err_door_rejected_short">Door rejected</string>
+    <string name="err_device_prefixed">%1$s: %2$s</string>
+    <string name="result_sent_one">Command sent</string>
+    <string name="result_sent_many">Command sent to %1$d doors</string>
+    <plurals name="result_partial">
+        <item quantity="one">Sent to %1$d door; problems: %2$s</item>
+        <item quantity="many">Sent to %1$d doors; problems: %2$s</item>
+        <item quantity="other">Sent to %1$d doors; problems: %2$s</item>
+    </plurals>
+    <string name="result_failed_default">Command not executed</string>
+    <string name="err_timeout_connect">%1$s is not responding (connection timeout): check Wi-Fi or VPN</string>
+    <string name="err_no_route_vpn">No route to %1$s: VPN off or wrong network?</string>
+    <string name="err_refused">%1$s refused the connection</string>
+    <string name="err_net_unreachable">No route to %1$s (network unreachable): VPN off or wrong network?</string>
+    <string name="err_network_to">Network error to %1$s: %2$s</string>
+    <string name="err_read_timeout">%1$s stopped responding (read timeout): slow or unstable connection</string>
+    <string name="err_network_generic">Network error</string>
+    <string name="err_unexpected_response">Unexpected response from the controller</string>
+    <string name="err_credentials_rejected">Credentials rejected</string>
+    <string name="err_encryption_unsupported">Unsupported encryption method: %1$s</string>
+    <string name="err_no_doors_reported">The controller reported no doors</string>
+    <string name="err_bad_magic">Invalid response from the controller (unknown format)</string>
+    <string name="err_bad_length">Invalid response from the controller (length %1$d)</string>
+    <string name="err_device_missing">Device not found</string>
+    <string name="err_credentials_not_saved">Credentials not saved</string>
+    <string name="err_auth_expired">Authentication expired: try again</string>
+    <string name="err_credentials_undecryptable">Credentials cannot be decrypted (screen lock removed or changed, or damaged data): they must be re-entered</string>
+    <string name="err_save_failed">Unable to save the data</string>
+    <string name="err_credentials_unreadable">Credentials unreadable</string>
+
+    <!-- Brand names: tiles are numbered, and the manifest cannot format numbers -->
+    <string name="tile_name" translatable="false">Dahua %1$d</string>
+    <string name="tile_label_1" translatable="false">Dahua 1</string>
+    <string name="tile_label_2" translatable="false">Dahua 2</string>
+    <string name="tile_label_3" translatable="false">Dahua 3</string>
+    <string name="tile_label_4" translatable="false">Dahua 4</string>
+    <string name="tile_label_5" translatable="false">Dahua 5</string>
+    <string name="tile_label_6" translatable="false">Dahua 6</string>
+    <string name="tile_label_7" translatable="false">Dahua 7</string>
+    <string name="tile_label_8" translatable="false">Dahua 8</string>
+    <string name="tile_label_9" translatable="false">Dahua 9</string>
+    <string name="tile_label_10" translatable="false">Dahua 10</string>
+    <string name="tile_label_11" translatable="false">Dahua 11</string>
+    <string name="tile_label_12" translatable="false">Dahua 12</string>
+    <string name="tile_label_13" translatable="false">Dahua 13</string>
+    <string name="tile_label_14" translatable="false">Dahua 14</string>
+    <string name="tile_label_15" translatable="false">Dahua 15</string>
+    <string name="tile_label_16" translatable="false">Dahua 16</string>
+    <string name="tile_label_17" translatable="false">Dahua 17</string>
+    <string name="tile_label_18" translatable="false">Dahua 18</string>
+    <string name="tile_label_19" translatable="false">Dahua 19</string>
+    <string name="tile_label_20" translatable="false">Dahua 20</string>
+    <string name="tile_label_21" translatable="false">Dahua 21</string>
+    <string name="tile_label_22" translatable="false">Dahua 22</string>
+    <string name="tile_label_23" translatable="false">Dahua 23</string>
+    <string name="tile_label_24" translatable="false">Dahua 24</string>
+    <string name="tile_label_25" translatable="false">Dahua 25</string>
+</resources>

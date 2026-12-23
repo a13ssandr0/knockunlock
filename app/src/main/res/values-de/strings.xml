@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Generic actions -->
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_edit">Bearbeiten</string>
+    <string name="action_back">Zurück</string>
+    <string name="action_open">Öffnen</string>
+    <string name="action_show">Anzeigen</string>
+    <string name="action_hide">Ausblenden</string>
+    <string name="error_generic">Fehler</string>
+
+    <!-- Biometric prompt -->
+    <string name="auth_title">Bestätigen Sie Ihre Identität</string>
+    <string name="auth_subtitle_open">Zum Öffnen der Tür</string>
+    <string name="auth_subtitle_unlock">Zum Entsperren der App</string>
+    <string name="auth_subtitle_use">Zum Verwenden der Zugangsdaten am Controller</string>
+    <string name="auth_subtitle_edit">Zum Anzeigen und Bearbeiten der Zugangsdaten</string>
+    <string name="auth_subtitle_save">Zum Speichern der Änderungen</string>
+    <string name="auth_subtitle_delete">Zum Löschen des Geräts</string>
+
+    <!-- Doors -->
+    <string name="door_default_name">Tür %1$d</string>
+
+    <!-- Device list -->
+    <string name="cd_configure_tiles">Kacheln einrichten</string>
+    <string name="cd_lock_now">Jetzt sperren</string>
+    <string name="cd_unlock">Entsperren</string>
+    <string name="snack_locked">App gesperrt</string>
+    <plurals name="snack_unlocked">
+        <item quantity="one">Für %d Minute entsperrt</item>
+        <item quantity="other">Für %d Minuten entsperrt</item>
+    </plurals>
+    <string name="fab_add_device">Gerät hinzufügen</string>
+    <string name="empty_devices">Keine Geräte.\nFügen Sie mit der Schaltfläche unten einen Controller hinzu: Die Türen werden automatisch erkannt.</string>
+    <string name="device_no_doors_hint">Keine Türen: Öffnen Sie „Bearbeiten“ und tippen Sie auf „Türen aktualisieren“.</string>
+
+    <!-- Device edit -->
+    <string name="title_new_device">Neues Gerät</string>
+    <string name="title_edit_device">Gerät bearbeiten</string>
+    <string name="fill_all_fields">Geben Sie Name, Adresse, einen gültigen Port, Benutzername und Passwort ein</string>
+    <string name="field_name">Name</string>
+    <string name="field_host">IP-Adresse</string>
+    <string name="field_port">Port</string>
+    <string name="field_user">Benutzername</string>
+    <string name="field_password">Passwort</string>
+    <string name="doors_title">Türen</string>
+    <string name="refresh_doors">Türen aktualisieren</string>
+    <plurals name="doors_found">
+        <item quantity="one">%d Tür gefunden</item>
+        <item quantity="other">%d Türen gefunden</item>
+    </plurals>
+    <string name="doors_hint">Die Türen werden beim Speichern oder mit „Türen aktualisieren“ vom Controller gelesen.</string>
+    <string name="door_label_field">Bezeichnung (%1$s)</string>
+    <string name="door_hidden">Ausgeblendet</string>
+    <string name="save_busy">Bitte warten…</string>
+    <string name="delete_device">Gerät löschen</string>
+    <string name="secrets_error">%1$s. Gehen Sie zurück und versuchen Sie es erneut oder geben Sie Benutzername und Passwort neu ein.</string>
+    <string name="cannot_save_credentials">Zugangsdaten konnten nicht gespeichert werden</string>
+    <string name="saved_title">Gerät gespeichert</string>
+    <string name="saved_reason_hint">%1$s. Prüfen Sie Benutzername und Passwort.</string>
+    <string name="saved_body">%1$s\n\nDie Türen wurden nicht aktualisiert. Sie können die Angaben jetzt korrigieren oder es später mit „Türen aktualisieren“ erneut versuchen.</string>
+    <string name="delete_title">Gerät löschen?</string>
+    <string name="delete_body">Die gespeicherten Zugangsdaten werden ebenfalls gelöscht.</string>
+
+    <!-- Tile configuration -->
+    <string name="tiles_title">Kacheln der Schnelleinstellungen</string>
+    <string name="tiles_info">Fügen Sie die Kacheln „Dahua N“ über die Schnelleinstellungen von Android hinzu (Stiftsymbol) und weisen Sie hier jeder eine oder mehrere Türen zu.</string>
+    <string name="tile_not_configured">Nicht eingerichtet</string>
+    <string name="tile_summary">%1$s (%2$s)</string>
+    <string name="tile_summary_removed">%1$s (entfernt)</string>
+    <string name="tile_no_doors_title">Keine Türen verfügbar</string>
+    <string name="tile_no_doors_body">Um eine Kachel einzurichten, müssen Sie zuerst einen Controller mit mindestens einer sichtbaren Tür hinzufügen. Gehen Sie zurück zur Liste und tippen Sie auf „Gerät hinzufügen“.</string>
+    <string name="tile_dialog_title">Dahua %1$d: Welche Türen soll diese Kachel öffnen?</string>
+
+    <!-- Widget (short texts: they must fit a single column) -->
+    <string name="widget_description">Öffnet eine Tür mit einem Tippen</string>
+    <string name="widget_config_title">Tür für das Widget wählen</string>
+    <string name="widget_no_doors">Keine Türen verfügbar: Fügen Sie zuerst in der App ein Gerät hinzu.</string>
+    <string name="widget_open_app">Dahua Control öffnen</string>
+    <string name="widget_setup">Einrichten</string>
+    <string name="widget_tap_to_choose">Zum Wählen tippen</string>
+    <string name="widget_choose_door">Tür wählen</string>
+    <string name="widget_connecting">Wird verbunden</string>
+    <string name="widget_connecting_attempt">Wird verbunden %1$s</string>
+    <string name="widget_attempt">Versuch %1$s</string>
+    <string name="widget_auth">Anmeldung…</string>
+    <string name="widget_unlocked">Entriegelt</string>
+    <string name="widget_unreachable">Nicht erreichbar</string>
+    <string name="widget_credentials">Falsche Zugangsdaten</string>
+    <string name="widget_error">Fehler</string>
+
+    <!-- Opening result and errors (snackbars, toasts, dialogs) -->
+    <string name="err_no_doors_configured">Keine Türen eingerichtet</string>
+    <string name="err_open_in_progress">Eine Tür wird bereits geöffnet</string>
+    <string name="err_app_locked">App gesperrt: Bestätigen Sie Ihre Identität erneut</string>
+    <string name="err_cannot_instantiate_door">Der Controller kann nicht auf Tür %1$d zugreifen</string>
+    <string name="err_door_rejected">%1$s: Tür %2$d abgelehnt</string>
+    <string name="err_door_rejected_short">Tür abgelehnt</string>
+    <string name="err_device_prefixed">%1$s: %2$s</string>
+    <string name="result_sent_one">Befehl gesendet</string>
+    <string name="result_sent_many">Befehl an %1$d Türen gesendet</string>
+    <plurals name="result_partial">
+        <item quantity="one">An %1$d Tür gesendet; Probleme: %2$s</item>
+        <item quantity="other">An %1$d Türen gesendet; Probleme: %2$s</item>
+    </plurals>
+    <string name="result_failed_default">Befehl nicht ausgeführt</string>
+    <string name="err_timeout_connect">%1$s antwortet nicht (Zeitüberschreitung beim Verbinden): Prüfen Sie WLAN oder VPN</string>
+    <string name="err_no_route_vpn">Keine Route zu %1$s: VPN aus oder falsches Netzwerk?</string>
+    <string name="err_refused">%1$s hat die Verbindung abgelehnt</string>
+    <string name="err_net_unreachable">Keine Route zu %1$s (Netzwerk nicht erreichbar): VPN aus oder falsches Netzwerk?</string>
+    <string name="err_network_to">Netzwerkfehler bei %1$s: %2$s</string>
+    <string name="err_read_timeout">%1$s antwortet nicht mehr (Zeitüberschreitung beim Lesen): langsame oder instabile Verbindung</string>
+    <string name="err_network_generic">Netzwerkfehler</string>
+    <string name="err_unexpected_response">Unerwartete Antwort vom Controller</string>
+    <string name="err_credentials_rejected">Zugangsdaten abgelehnt</string>
+    <string name="err_encryption_unsupported">Nicht unterstützte Verschlüsselungsmethode: %1$s</string>
+    <string name="err_no_doors_reported">Der Controller hat keine Türen gemeldet</string>
+    <string name="err_bad_magic">Ungültige Antwort vom Controller (unbekanntes Format)</string>
+    <string name="err_bad_length">Ungültige Antwort vom Controller (Länge %1$d)</string>
+    <string name="err_device_missing">Gerät nicht gefunden</string>
+    <string name="err_credentials_not_saved">Zugangsdaten nicht gespeichert</string>
+    <string name="err_auth_expired">Authentifizierung abgelaufen: Versuchen Sie es erneut</string>
+    <string name="err_credentials_undecryptable">Die Zugangsdaten können nicht entschlüsselt werden (Displaysperre entfernt oder geändert oder Daten beschädigt): Sie müssen neu eingegeben werden</string>
+    <string name="err_save_failed">Daten konnten nicht gespeichert werden</string>
+    <string name="err_credentials_unreadable">Zugangsdaten nicht lesbar</string>
+</resources>
