@@ -22,8 +22,8 @@ android {
         applicationId = "io.github.a13ssandr0.knockunlock"
         minSdk = 29
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
     }
 
     // Signing keys live outside the repository. keystore.properties holds the app signing key (APK for GitHub

@@ -1,0 +1,1 @@
+Import your devices by opening a .dctl backup file with Knock Unlock, or by sharing it to the app.
