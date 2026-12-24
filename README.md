@@ -6,7 +6,7 @@ or a VPN.
 - Doors are discovered from the controller.
 - Home screen widgets and quick settings tiles.
 - Credentials encrypted on the phone and protected by fingerprint or screen lock.
-- Encrypted export and import of your controllers.
+- Encrypted export and import of your controllers; a `.dctl` backup can also be opened or shared to the app.
 - English, Italian, French, Spanish, German, Simplified Chinese.
 
 **Try it without hardware:** add a device with address `demo` (any username and password). Its four doors

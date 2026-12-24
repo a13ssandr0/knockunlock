@@ -36,6 +36,27 @@
                 <action android:name="android.intent.action.APPLICATION_PREFERENCES" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <!-- Backup files (.dctl) from "Open with" and "Share". Android has no MIME type for the extension:
+                 file providers report a generic binary file, so the content is checked before importing. -->
+            <intent-filter android:label="@string/app_name">
+                <action android:name="android.intent.action.VIEW" />
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/octet-stream" />
+            </intent-filter>
+            <!-- Providers that report another type but keep the file name in the address. The repeated
+                 patterns are for names with more dots: the matcher does not backtrack. -->
+            <intent-filter android:label="@string/app_name">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:host="*" />
+                <data android:mimeType="*/*" />
+                <data android:pathPattern=".*\\.dctl" />
+                <data android:pathPattern=".*\\..*\\.dctl" />
+                <data android:pathPattern=".*\\..*\\..*\\.dctl" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.dctl" />
+            </intent-filter>
         </activity>
 
         <!-- No UI: used by tiles and widgets for biometrics + opening. -->

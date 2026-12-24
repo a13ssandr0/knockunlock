@@ -3,6 +3,7 @@
 
 package io.github.a13ssandr0.knockunlock
 
+import android.content.ContentResolver
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -11,11 +12,13 @@ import android.text.InputType
 import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.Toast
+import androidx.activity.addCallback
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts.CreateDocument
 import androidx.activity.result.contract.ActivityResultContracts.OpenDocument
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.content.IntentCompat
 import androidx.core.widget.doAfterTextChanged
 import androidx.lifecycle.lifecycleScope
 import androidx.preference.Preference
@@ -40,10 +43,23 @@ class SettingsActivity : AppCompatActivity() {
         if (savedInstanceState == null) {
             supportFragmentManager.beginTransaction().replace(R.id.settings, SettingsFragment()).commit()
         }
+        // Opened by "Open with" or "Share" we are in the other app's task: going back must lead into our app.
+        // An app already open keeps its main screen.
+        if (intent.action == Intent.ACTION_VIEW || intent.action == Intent.ACTION_SEND) {
+            onBackPressedDispatcher.addCallback(this) {
+                startActivity(
+                    Intent(this@SettingsActivity, MainActivity::class.java).addFlags(
+                        Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or
+                            Intent.FLAG_ACTIVITY_SINGLE_TOP
+                    )
+                )
+                finish()
+            }
+        }
     }
 
     override fun onSupportNavigateUp(): Boolean {
-        finish()
+        onBackPressedDispatcher.onBackPressed() // the arrow and the system back do the same
         return true
     }
 }
@@ -58,7 +74,7 @@ class SettingsFragment : PreferenceFragmentCompat() {
         if (uri != null) export(uri, passphrase)
     }
     private val openFile = registerForActivityResult(OpenDocument()) { uri ->
-        if (uri != null) askPassphrase(R.string.menu_import, isNew = false) { import(uri, it) }
+        if (uri != null) open(uri)
     }
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
@@ -78,7 +94,16 @@ class SettingsFragment : PreferenceFragmentCompat() {
         onClick("import") { openFile.launch(arrayOf("*/*")) }
         findPreference<Preference>("version")?.summary =
             requireContext().packageManager.getPackageInfo(requireContext().packageName, 0).versionName
+        // Only the first time: not again when the screen is recreated.
+        if (savedInstanceState == null) sharedFile(requireActivity().intent)?.let(::open)
     }
+
+    /** The file received from "Open with" or "Share". Only content addresses: never a path of our own files. */
+    private fun sharedFile(intent: Intent): Uri? = when (intent.action) {
+        Intent.ACTION_VIEW -> intent.data
+        Intent.ACTION_SEND -> IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java)
+        else -> null
+    }?.takeIf { it.scheme == ContentResolver.SCHEME_CONTENT }
 
     override fun onResume() {
         super.onResume()
@@ -124,12 +149,13 @@ class SettingsFragment : PreferenceFragmentCompat() {
         )
     }
 
-    private fun import(uri: Uri, passphrase: String) {
+    /** Reads the file and, if it is a backup, asks for its passphrase. */
+    private fun open(uri: Uri) {
         val resolver = requireContext().contentResolver
         lifecycleScope.launch {
-            val content = runCatching {
+            val bytes = runCatching {
                 withContext(Dispatchers.IO) {
-                    val bytes = checkNotNull(resolver.openInputStream(uri)).use { input ->
+                    checkNotNull(resolver.openInputStream(uri)).use { input ->
                         val out = ByteArrayOutputStream()
                         val buffer = ByteArray(8192)
                         while (true) {
@@ -139,10 +165,17 @@ class SettingsFragment : PreferenceFragmentCompat() {
                             require(out.size() <= Backup.MAX_BYTES)
                         }
                         out.toByteArray()
-                    }
-                    Backup.decrypt(bytes, passphrase)
+                    }.also { require(Backup.isBackup(it)) }
                 }
             }.getOrElse { return@launch message(getString(R.string.backup_wrong_passphrase)) }
+            askPassphrase(R.string.menu_import, isNew = false) { import(bytes, it) }
+        }
+    }
+
+    private fun import(bytes: ByteArray, passphrase: String) {
+        lifecycleScope.launch {
+            val content = runCatching { withContext(Dispatchers.IO) { Backup.decrypt(bytes, passphrase) } }
+                .getOrElse { return@launch message(getString(R.string.backup_wrong_passphrase)) }
             BiometricGate.ask(
                 requireActivity(), getString(R.string.auth_subtitle_import),
                 onOk = {

@@ -44,10 +44,14 @@ object Backup {
         return MAGIC + salt + iv + cipher.doFinal(json.toString().toByteArray())
     }
 
+    /** Cheap check, before asking for the passphrase. */
+    fun isBackup(data: ByteArray) =
+        data.size > MAGIC.size + SALT_LEN + IV_LEN && data.copyOf(MAGIC.size).contentEquals(MAGIC)
+
     /** Throws on a wrong passphrase, a damaged file or anything that is not a backup. */
     fun decrypt(data: ByteArray, passphrase: String): Content {
         val start = MAGIC.size + SALT_LEN + IV_LEN
-        require(data.size > start && data.copyOf(MAGIC.size).contentEquals(MAGIC))
+        require(isBackup(data))
         val salt = data.copyOfRange(MAGIC.size, MAGIC.size + SALT_LEN)
         val iv = data.copyOfRange(MAGIC.size + SALT_LEN, start)
         val plain = cipher(Cipher.DECRYPT_MODE, passphrase, salt, iv).doFinal(data, start, data.size - start)
