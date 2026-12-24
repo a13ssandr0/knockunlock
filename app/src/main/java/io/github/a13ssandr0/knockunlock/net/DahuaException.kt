@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Alessandro Campolo
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package io.github.a13ssandr0.knockunlock.net
 
 import java.io.IOException

@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Alessandro Campolo
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package io.github.a13ssandr0.knockunlock.net
 
 /** Phases of an opening, reported in real time (widgets show them while the connection progresses). */

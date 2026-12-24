@@ -1,6 +1,10 @@
+// Copyright (C) 2026 Alessandro Campolo
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package io.github.a13ssandr0.knockunlock
 
 import android.appwidget.AppWidgetManager
+import android.content.ComponentName
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -37,7 +41,9 @@ class WidgetConfigActivity : ComponentActivity() {
         enableEdgeToEdge()
         setResult(RESULT_CANCELED)
         widgetId = intent.getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, AppWidgetManager.INVALID_APPWIDGET_ID)
-        if (widgetId == AppWidgetManager.INVALID_APPWIDGET_ID) {
+        // Exported for the launcher: ignore ids that are not one of our widgets (any app can start this).
+        val provider = AppWidgetManager.getInstance(this).getAppWidgetInfo(widgetId)?.provider
+        if (provider != ComponentName(this, DoorWidgetReceiver::class.java)) {
             finish()
             return
         }

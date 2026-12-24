@@ -44,4 +44,9 @@ Build from a clean checkout of the commit to be tagged.
 
 ## License
 
+Copyright (C) 2026 Alessandro Campolo
+
 GPL-3.0-or-later, see [LICENSE](LICENSE).
+
+Some icons come from or are based on [Material Symbols and Material Icons](https://github.com/google/material-design-icons)
+by Google, under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
