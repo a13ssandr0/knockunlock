@@ -105,10 +105,10 @@
         <item quantity="other">已发送到 %1$d 扇门；问题：%2$s</item>
     </plurals>
     <string name="result_failed_default">指令未执行</string>
-    <string name="err_timeout_connect">%1$s 无响应（连接超时）：请检查 Wi-Fi 或 VPN</string>
-    <string name="err_no_route_vpn">无法路由到 %1$s：VPN 未开启或网络不对？</string>
+    <string name="err_timeout_connect">%1$s 无响应（连接超时）：请检查网络连接</string>
+    <string name="err_no_route_vpn">无法路由到 %1$s：请检查网络连接</string>
     <string name="err_refused">%1$s 拒绝了连接</string>
-    <string name="err_net_unreachable">无法路由到 %1$s（网络不可达）：VPN 未开启或网络不对？</string>
+    <string name="err_net_unreachable">无法路由到 %1$s（网络不可达）：请检查网络连接</string>
     <string name="err_network_to">连接 %1$s 时网络出错：%2$s</string>
     <string name="err_read_timeout">%1$s 停止响应（读取超时）：连接缓慢或不稳定</string>
     <string name="err_network_generic">网络错误</string>

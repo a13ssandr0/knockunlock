@@ -111,10 +111,10 @@
         <item quantity="other">Enviado a %1$d puertas; problemas: %2$s</item>
     </plurals>
     <string name="result_failed_default">Orden no ejecutada</string>
-    <string name="err_timeout_connect">%1$s no responde (tiempo de conexión agotado): comprueba la conexión Wi-Fi o la VPN</string>
-    <string name="err_no_route_vpn">No hay ruta a %1$s: ¿la VPN está desactivada o es otra red?</string>
+    <string name="err_timeout_connect">%1$s no responde (tiempo de conexión agotado): comprueba la conexión</string>
+    <string name="err_no_route_vpn">No hay ruta a %1$s: comprueba la conexión</string>
     <string name="err_refused">%1$s ha rechazado la conexión</string>
-    <string name="err_net_unreachable">No hay ruta a %1$s (red inaccesible): ¿la VPN está desactivada o es otra red?</string>
+    <string name="err_net_unreachable">No hay ruta a %1$s (red inaccesible): comprueba la conexión</string>
     <string name="err_network_to">Error de red con %1$s: %2$s</string>
     <string name="err_read_timeout">%1$s ha dejado de responder (tiempo de lectura agotado): conexión lenta o inestable</string>
     <string name="err_network_generic">Error de red</string>

@@ -113,10 +113,10 @@
         <item quantity="other">Sent to %1$d doors; problems: %2$s</item>
     </plurals>
     <string name="result_failed_default">Command not executed</string>
-    <string name="err_timeout_connect">%1$s is not responding (connection timeout): check Wi-Fi or VPN</string>
-    <string name="err_no_route_vpn">No route to %1$s: VPN off or wrong network?</string>
+    <string name="err_timeout_connect">%1$s is not responding (connection timeout): check the connection</string>
+    <string name="err_no_route_vpn">No route to %1$s: check the connection</string>
     <string name="err_refused">%1$s refused the connection</string>
-    <string name="err_net_unreachable">No route to %1$s (network unreachable): VPN off or wrong network?</string>
+    <string name="err_net_unreachable">No route to %1$s (network unreachable): check the connection</string>
     <string name="err_network_to">Network error to %1$s: %2$s</string>
     <string name="err_read_timeout">%1$s stopped responding (read timeout): slow or unstable connection</string>
     <string name="err_network_generic">Network error</string>

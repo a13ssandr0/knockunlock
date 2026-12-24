@@ -111,10 +111,10 @@
         <item quantity="other">Inviato a %1$d porte; problemi: %2$s</item>
     </plurals>
     <string name="result_failed_default">Comando non eseguito</string>
-    <string name="err_timeout_connect">%1$s non risponde (timeout di connessione): controlla il Wi-Fi o la VPN</string>
-    <string name="err_no_route_vpn">Nessun percorso verso %1$s: VPN spenta o rete sbagliata?</string>
+    <string name="err_timeout_connect">%1$s non risponde (timeout di connessione): controlla la connessione</string>
+    <string name="err_no_route_vpn">Nessun percorso verso %1$s: controlla la connessione</string>
     <string name="err_refused">%1$s ha rifiutato la connessione</string>
-    <string name="err_net_unreachable">Nessun percorso verso %1$s (rete non raggiungibile): VPN spenta o rete sbagliata?</string>
+    <string name="err_net_unreachable">Nessun percorso verso %1$s (rete non raggiungibile): controlla la connessione</string>
     <string name="err_network_to">Errore di rete verso %1$s: %2$s</string>
     <string name="err_read_timeout">%1$s ha smesso di rispondere (timeout in lettura): connessione lenta o instabile</string>
     <string name="err_network_generic">Errore di rete</string>

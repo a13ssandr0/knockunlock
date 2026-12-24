@@ -108,10 +108,10 @@
         <item quantity="other">An %1$d Türen gesendet; Probleme: %2$s</item>
     </plurals>
     <string name="result_failed_default">Befehl nicht ausgeführt</string>
-    <string name="err_timeout_connect">%1$s antwortet nicht (Zeitüberschreitung beim Verbinden): Prüfen Sie WLAN oder VPN</string>
-    <string name="err_no_route_vpn">Keine Route zu %1$s: VPN aus oder falsches Netzwerk?</string>
+    <string name="err_timeout_connect">%1$s antwortet nicht (Zeitüberschreitung beim Verbinden): Prüfen Sie die Verbindung</string>
+    <string name="err_no_route_vpn">Keine Route zu %1$s: Prüfen Sie die Verbindung</string>
     <string name="err_refused">%1$s hat die Verbindung abgelehnt</string>
-    <string name="err_net_unreachable">Keine Route zu %1$s (Netzwerk nicht erreichbar): VPN aus oder falsches Netzwerk?</string>
+    <string name="err_net_unreachable">Keine Route zu %1$s (Netzwerk nicht erreichbar): Prüfen Sie die Verbindung</string>
     <string name="err_network_to">Netzwerkfehler bei %1$s: %2$s</string>
     <string name="err_read_timeout">%1$s antwortet nicht mehr (Zeitüberschreitung beim Lesen): langsame oder instabile Verbindung</string>
     <string name="err_network_generic">Netzwerkfehler</string>
