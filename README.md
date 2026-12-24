@@ -28,11 +28,19 @@ Needs JDK 21 and the Android SDK (platform 36).
 The release is signed only if `keystore.properties` exists in the project root (never commit it):
 
 ```
-storeFile=/path/to/upload.jks
+storeFile=/path/to/app-signing.jks
 storePassword=...
-keyAlias=upload
+keyAlias=...
 keyPassword=...
 ```
+
+## Release
+
+Build from a clean checkout of the commit to be tagged.
+
+- APK (GitHub and F-Droid), signed with the app signing key: `./gradlew assembleRelease`
+- Bundle (Google Play), signed with the separate upload key described in `upload-keystore.properties`:
+  `./gradlew bundleRelease -PkeystoreProperties=upload-keystore.properties`
 
 ## License
 

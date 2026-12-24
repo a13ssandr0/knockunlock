@@ -6,6 +6,7 @@ build/
 *.apk
 .idea/
 keystore.properties
+upload-keystore.properties
 *.jks
 *.keystore
 *.dctl

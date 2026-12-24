@@ -23,9 +23,12 @@ android {
         versionName = "3.0"
     }
 
-    // The upload key lives outside the repository. Without keystore.properties the release APK is left
-    // unsigned, which is what F-Droid expects.
-    val keystore = rootProject.file("keystore.properties")
+    // Signing keys live outside the repository. keystore.properties holds the app signing key (APK for GitHub
+    // and F-Droid); -PkeystoreProperties=upload-keystore.properties selects the Play upload key for the bundle.
+    // Without the file the release is left unsigned, which is what F-Droid expects.
+    val keystoreName = providers.gradleProperty("keystoreProperties")
+    val keystore = rootProject.file(keystoreName.getOrElse("keystore.properties"))
+    require(keystore.exists() || !keystoreName.isPresent) { "Missing $keystore" }
     if (keystore.exists()) {
         val props = Properties().apply { keystore.inputStream().use(::load) }
         signingConfigs.create("release") {
