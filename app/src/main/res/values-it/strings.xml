@@ -176,4 +176,5 @@
     <string name="about_source">Codice sorgente su GitHub</string>
     <string name="about_author">Sviluppatore</string>
     <string name="about_version">Versione</string>
+    <string name="door_hold_hint">Tieni premuto per aprire</string>
 </resources>

@@ -173,4 +173,5 @@
     <string name="about_source">Quellcode auf GitHub</string>
     <string name="about_author">Entwickler</string>
     <string name="about_version">Version</string>
+    <string name="door_hold_hint">Zum Öffnen gedrückt halten</string>
 </resources>

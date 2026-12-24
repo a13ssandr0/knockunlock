@@ -20,7 +20,6 @@ import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.ElevatedCard
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExtendedFloatingActionButton
-import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -42,6 +41,15 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.TextButton
+import android.content.res.Configuration
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.height
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.ui.platform.LocalConfiguration
+import io.github.a13ssandr0.knockunlock.net.Phase
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.rememberVectorPainter
@@ -81,20 +89,42 @@ fun DeviceListScreen(
         derivedStateOf { !listState.canScrollBackward || listState.lastScrolledBackward }
     }
 
-    // Really opens the door: only from a tap on "Open", after biometrics.
+    // What each tile is showing; a door with no entry is at rest.
+    val phases = remember { mutableStateMapOf<DoorRef, Phase>() }
+    val reverts = remember { mutableMapOf<DoorRef, Job>() }
+    val columns = if (LocalConfiguration.current.orientation == Configuration.ORIENTATION_LANDSCAPE) 4 else 2
+
+    fun message(text: String) = scope.launch {
+        snack.currentSnackbarData?.dismiss()
+        snack.showSnackbar(text)
+    }
+
+    // Really opens the door: only from a long press on its tile, after biometrics. One command at a time.
     fun open(ref: DoorRef) {
-        if (busy) return
+        if (busy) {
+            message(ctx.getString(R.string.err_open_in_progress))
+            return
+        }
         BiometricGate.unlockThen(
             activity, activity.getString(R.string.auth_subtitle_open),
             onOk = {
                 busy = true
+                reverts.remove(ref)?.cancel()
+                val widgets = WidgetStatus.callback(activity)
                 scope.launch {
-                    val r = DahuaClient.openDoors(listOf(ref), WidgetStatus.callback(activity))
+                    val r = DahuaClient.openDoors(listOf(ref)) { door, phase ->
+                        widgets(door, phase)
+                        phases[door] = phase
+                    }
                     busy = false
-                    snack.showSnackbar(r.getOrElse { it.message ?: ctx.getString(R.string.error_generic) })
+                    reverts[ref] = scope.launch {
+                        delay(5_000)
+                        phases.remove(ref)
+                    }
+                    message(r.getOrElse { it.message ?: ctx.getString(R.string.error_generic) })
                 }
             },
-            onFail = { scope.launch { snack.showSnackbar(it) } }
+            onFail = { message(it) }
         )
     }
 
@@ -201,16 +231,23 @@ fun DeviceListScreen(
                                     modifier = Modifier.padding(top = 8.dp),
                                 )
                             }
-                            doors.forEach { door ->
+                            doors.chunked(columns).forEach { row ->
                                 Row(
-                                    Modifier.fillMaxWidth().padding(top = 8.dp),
-                                    verticalAlignment = Alignment.CenterVertically,
+                                    Modifier.fillMaxWidth().height(IntrinsicSize.Min).padding(top = 8.dp),
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp),
                                 ) {
-                                    Text(door.displayName(ctx), Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
-                                    FilledTonalButton(
-                                        onClick = { open(DoorRef(d.id, door.index)) },
-                                        enabled = !busy,
-                                    ) { Text(stringResource(R.string.action_open)) }
+                                    row.forEach { door ->
+                                        val ref = DoorRef(d.id, door.index)
+                                        DoorTile(
+                                            door.displayName(ctx),
+                                            phases[ref],
+                                            onClick = { message(ctx.getString(R.string.door_hold_hint)) },
+                                            onOpen = { open(ref) },
+                                            modifier = Modifier.weight(1f).fillMaxHeight(),
+                                        )
+                                    }
+                                    // Keeps the tiles of an incomplete row as wide as the others.
+                                    repeat(columns - row.size) { Spacer(Modifier.weight(1f)) }
                                 }
                             }
                         }

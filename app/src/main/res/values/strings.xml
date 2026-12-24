@@ -180,4 +180,5 @@
     <string name="about_source">Source code on GitHub</string>
     <string name="about_author">Developer</string>
     <string name="about_version">Version</string>
+    <string name="door_hold_hint">Press and hold to open</string>
 </resources>
